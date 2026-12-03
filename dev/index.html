@@ -267,10 +267,12 @@ h2{font-size:clamp(1.9rem,3.6vw,2.6rem); letter-spacing:-.02em; line-height:1.1;
 .cv li{padding-block:12px; border-bottom:1px solid var(--rule)}
 .cv b{display:block; font-weight:650}
 .cv span{color:var(--muted); font-size:.95rem}
-.skillset{display:grid; grid-template-columns:9em 1fr; gap:12px 16px; margin:0}
-.skillset dt{color:var(--muted); font-size:.95rem; padding-top:1px}
-.skillset dd{margin:0}
-@media (max-width:520px){.skillset{grid-template-columns:1fr; gap:2px} .skillset dd{margin-bottom:12px}}
+.kit .row{display:grid; grid-template-columns:13em 1fr; gap:6px 32px; padding-block:20px; border-top:1px solid var(--rule)}
+.kit .row:first-child{border-top:0; padding-top:0}
+.kit h3{font-size:1.05rem; margin:0; grid-row:span 2}
+.kit p{margin:0; max-width:62em}
+.kit .where{color:var(--muted); font-size:.95rem}
+@media (max-width:760px){.kit .row{grid-template-columns:1fr; gap:6px} .kit h3{grid-row:auto}}
 .bio p{margin:0 0 16px; max-width:36em}
 
 /* Contact */
@@ -287,6 +289,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
   <a class="brand" href="#top"><span class="mark" aria-hidden="true">CH</span><span data-i18n="name">Chang Hee Han</span></a>
   <nav aria-label="Sections">
     <a href="#work" data-i18n="nav_log">Work</a>
+    <a href="#tools" data-i18n="nav_tools">Tools</a>
     <a href="#projects" data-i18n="nav_proj">Projects</a>
     <a href="#about" data-i18n="nav_about">About</a>
     <a href="#contact" data-i18n="nav_contact">Contact</a>
@@ -440,6 +443,27 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     </div>
   </section>
 
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="tools_h">Tools I work with</h2>
+        <p data-i18n="tools_p">Everything here is in my resume. Under each group is where I used it.</p>
+      </div>
+      <div class="kit">
+        <div class="row"><h3 data-i18n="k1t">On site</h3><p data-i18n="k1d">Installation and commissioning, factory acceptance tests (FAT), punch lists, endurance, aging and certification tests (EMC, explosion-proof), fault isolation from logs and remote drive tests, customer demos, installation and test manuals, hardware and software version records for each site</p><p class="where" data-i18n="k1w">Used in: the steelworks robot fleet, the 500 km endurance test, the power-plant robot</p></div>
+        <div class="row"><h3 data-i18n="k2t">Embedded and robot software</h3><p data-i18n="k2d">Linux on Qualcomm QCS610 (aarch64), BSP flashing, systemd services and watchdogs, Python, C++, C shims and ctypes bindings, cross-compiling with the Qualcomm OE SDK, SNPE 2.x, RTSP and MJPEG video, RS-485 motor protocols, shared-memory IPC, Git with merge-request review</p><p class="where" data-i18n="k2w">Used in: the thermal-camera capture service, the robot app, the on-robot inference service</p></div>
+        <div class="row"><h3 data-i18n="k3t">Robotics and simulation</h3><p data-i18n="k3d">ROS 2 Humble, Unitree Go2 SDK, teleoperated master/slave arm, WebRTC remote control, Foxglove, NVIDIA Omniverse and Isaac Sim, Unreal and XR (Meta Quest) prototypes</p><p class="where" data-i18n="k3w">Used in: the four-legged inspection robot, synthetic data for the KIEE paper</p></div>
+        <div class="row"><h3 data-i18n="k4t">Sensors</h3><p data-i18n="k4d">i3system TE-EV1 and FLIR Lepton 3.5 thermal cameras (radiometric LWIR), Sony IMX334 RGB, acoustic arrays and the Batcam CX sound camera, LiDAR, Intel RealSense, GPS on LTE modems, 6-DoF motion capture, 3D scanner data, 4–20 mA flow meters</p><p class="where" data-i18n="k4w">Used in: the inspection robots, the shipbuilding consortium</p></div>
+        <div class="row"><h3 data-i18n="k5t">Edge AI and datasets</h3><p data-i18n="k5d">PyTorch, TensorFlow with XLA, Qualcomm SNPE, YOLO, U-Net, DeepLabV3, WideResNet and SoundNet, OpenCV, LabelImg, dataset building and statistics, labelling manuals and vendor audits, error analysis</p><p class="where" data-i18n="k5w">Used in: fault detection on the robot, the fire and smoke dataset, river flood monitoring</p></div>
+        <div class="row"><h3 data-i18n="k6t">Data platforms</h3><p data-i18n="k6d">OpenSearch, MongoDB, MinIO (S3), HDF5 (h5py), Docker and Docker Compose, schema audits and type validation, NAS inventories over CIFS, duplicate and corruption detection, rclone, cron backups, fluent-bit</p><p class="where" data-i18n="k6w">Used in: the data-lake mirror, the 73 TB NAS audit, the consortium data validation</p></div>
+        <div class="row"><h3 data-i18n="k7t">Networks</h3><p data-i18n="k7d">Industrial 5G and private LTE, field measurement with iperf3 and ping, modem logs, NAT and port-forwarding design, long-range Wi-Fi bridges, firewalls, LACP, Caddy, Tailscale, ufw</p><p class="where" data-i18n="k7w">Used in: the steelworks links, the plant's first 5G modem, hosting the consortium viewer</p></div>
+        <div class="row"><h3 data-i18n="k8t">IT infrastructure</h3><p data-i18n="k8d">Proxmox with GPU passthrough (VFIO), Nutanix, Infoblox DNS and DHCP, Veeam backup, Ruckus WLAN, VDI, Active Directory, Flask</p><p class="where" data-i18n="k8w">Used in: the university IT team, my home server</p></div>
+        <div class="row"><h3 data-i18n="k9t">Hardware</h3><p data-i18n="k9d">Liquid-cooled multi-GPU workstations, Prusa 3D printers (repair, calibration, printed robot parts), robot mechanics (sprockets, idlers, hall sensors, charging contacts)</p><p class="where" data-i18n="k9w">Used in: my home server, robot maintenance on site</p></div>
+        <div class="row"><h3 data-i18n="k10t">At home, with AI coding agents</h3><p data-i18n="k10d">llama.cpp and Strata model serving, a Python gateway, Docker, Home Assistant, ESPHome on ESP32-S3, Whisper, TypeScript and Three.js, progressive web apps</p><p class="where" data-i18n="k10w">Used in: my AI server, Stack-chan, the apps and games. The agents write the code; I design, test and run it</p></div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <div class="wrap">
       <div class="sec-head">
@@ -527,15 +551,6 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
         <h2 data-i18n="about_h">About me</h2>
         <p style="margin-top:24px" data-i18n="bio1">I lived in the Boston area for twelve years, then came back to Korea for university. Since then I have worked in IT infrastructure and, for the last two years, with robots in heavy industry.</p>
         <p data-i18n="bio2">I want to work in Germany next, and later study for a master's there. I'm learning German with an app I built for my wife and me.</p>
-        <h3 style="margin-top:32px" data-i18n="tools_h">Tools I use</h3>
-        <dl class="skillset">
-          <dt data-i18n="sg1t">On site</dt><dd data-i18n="sg1d">Installation and commissioning, factory acceptance tests, punch lists, endurance and certification tests (EMC, explosion-proof), fault finding from logs, customer demos, manuals</dd>
-          <dt data-i18n="sg2t">Robot software</dt><dd data-i18n="sg2d">Linux on Qualcomm QCS610 (aarch64), systemd, Python, C++, ctypes and C shims, cross-compiling, SNPE, RTSP, RS-485, ROS 2, Unitree Go2 SDK, WebRTC</dd>
-          <dt data-i18n="sg3t">Sensors</dt><dd data-i18n="sg3d">i3system TE-EV1 and FLIR Lepton thermal cameras (LWIR), Sony IMX334 RGB, acoustic arrays, LiDAR, RealSense</dd>
-          <dt data-i18n="sg4t">Edge AI</dt><dd data-i18n="sg4d">PyTorch, TensorFlow, YOLO, U-Net, DeepLabV3, SoundNet, OpenCV, building and labelling datasets, error analysis</dd>
-          <dt data-i18n="sg5t">Data</dt><dd data-i18n="sg5d">MongoDB, OpenSearch, MinIO (S3), HDF5, Docker Compose, schema audits</dd>
-          <dt data-i18n="sg6t">Networks</dt><dd data-i18n="sg6d">5G and private LTE, NAT and port forwarding, firewalls, iperf3, LACP, Proxmox</dd>
-        </dl>
       </div>
       <div>
         <h3 data-i18n="exp_h">Experience</h3>
@@ -655,13 +670,27 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     about_h: '소개',
     bio1: '보스턴 지역에서 12년을 살다가 대학을 다니러 한국에 돌아왔어요. 그 뒤로 IT 인프라 일을 했고, 최근 2년은 중공업 현장에서 로봇과 일하고 있어요.',
     bio2: '다음에는 독일에서 일하고, 나중에는 그곳에서 석사 공부도 하고 싶어요. 아내와 함께 쓰려고 만든 앱으로 독일어를 배우고 있어요.',
-    tools_h: '쓰는 도구',
-    sg1t: '현장', sg1d: '설치·시운전, 공장 인수 시험(FAT), 펀치리스트, 내구·인증 시험(EMC, 방폭), 로그 기반 고장 분석, 고객 시연, 매뉴얼',
-    sg2t: '로봇 소프트웨어', sg2d: 'Linux(Qualcomm QCS610, aarch64), systemd, Python, C++, ctypes·C shim, 크로스 컴파일, SNPE, RTSP, RS-485, ROS 2, Unitree Go2 SDK, WebRTC',
-    sg3t: '센서', sg3d: 'i3system TE-EV1·FLIR Lepton 열화상 카메라(LWIR), Sony IMX334 RGB, 음향 어레이, LiDAR, RealSense',
-    sg4t: '엣지 AI', sg4d: 'PyTorch, TensorFlow, YOLO, U-Net, DeepLabV3, SoundNet, OpenCV, 데이터셋 구축·라벨링, 오류 분석',
-    sg5t: '데이터', sg5d: 'MongoDB, OpenSearch, MinIO(S3), HDF5, Docker Compose, 스키마 감사',
-    sg6t: '네트워크', sg6d: '5G·사설 LTE, NAT·포트포워딩, 방화벽, iperf3, LACP, Proxmox',
+    tools_h: '다루는 도구', tools_p: '모두 이력서에 있는 내용이에요. 각 묶음 아래에 어디에 썼는지 적었습니다.', nav_tools: '도구',
+    k1t: '현장 배포·신뢰성', k1d: '설치·시운전, 공장 인수 시험(FAT), 펀치리스트, 내구·에이징·인증 시험(EMC, 방폭), 로그와 원격 주행 시험 기반 장애 분석, 고객 시연, 설치·시험 매뉴얼, 현장별 HW/SW 버전 관리',
+    k1w: '쓴 곳: 제철소 로봇 플릿, 500 km 내구 시험, 발전소 로봇',
+    k2t: '임베디드·로봇 소프트웨어', k2d: 'Linux(Qualcomm QCS610, aarch64), BSP 플래싱, systemd 서비스와 워치독, Python, C++, C shim과 ctypes 바인딩, Qualcomm OE SDK 크로스 컴파일, SNPE 2.x, RTSP·MJPEG 영상, RS-485 모터 프로토콜, 공유 메모리 IPC, Git 머지 리퀘스트 리뷰',
+    k2w: '쓴 곳: 열화상 수집 서비스, 로봇 앱, 로봇 위 추론 서비스',
+    k3t: '로보틱스·시뮬레이션', k3d: 'ROS 2 Humble, Unitree Go2 SDK, 원격 조종 마스터/슬레이브 암, WebRTC 원격제어, Foxglove, NVIDIA Omniverse·Isaac Sim, Unreal·XR(Meta Quest) 프로토타입',
+    k3w: '쓴 곳: 사족보행 점검 로봇, KIEE 논문용 합성 데이터',
+    k4t: '센서', k4d: 'i3system TE-EV1·FLIR Lepton 3.5 열화상 카메라(방사형 LWIR), Sony IMX334 RGB, 음향 어레이와 Batcam CX 음향카메라, LiDAR, Intel RealSense, LTE 모뎀 GPS, 6자유도 모션캡처, 3D 스캐너 데이터, 4–20 mA 유량계',
+    k4w: '쓴 곳: 점검 로봇, 조선 컨소시엄',
+    k5t: '엣지 AI·데이터셋', k5d: 'PyTorch, TensorFlow(XLA), Qualcomm SNPE, YOLO, U-Net, DeepLabV3, WideResNet·SoundNet, OpenCV, LabelImg, 데이터셋 구축·통계, 라벨링 매뉴얼과 외주 검수, 오류 분석',
+    k5w: '쓴 곳: 로봇 위 고장 감지, 화재·연기 데이터셋, 하천 수위 모니터링',
+    k6t: '데이터 플랫폼', k6d: 'OpenSearch, MongoDB, MinIO(S3), HDF5(h5py), Docker·Docker Compose, 스키마 감사와 타입 검증, CIFS NAS 전수 조사, 중복·손상 파일 탐지, rclone, cron 백업, fluent-bit',
+    k6w: '쓴 곳: 데이터 레이크 미러, 73 TB NAS 감사, 컨소시엄 데이터 검증',
+    k7t: '네트워크', k7d: '산업용 5G·사설 LTE, iperf3·ping 현장 측정, 모뎀 로그, NAT·포트포워딩 설계, 장거리 Wi-Fi 브리지, 방화벽, LACP, Caddy, Tailscale, ufw',
+    k7w: '쓴 곳: 제철소 통신 링크, 공장의 첫 5G 모뎀, 컨소시엄 뷰어 호스팅',
+    k8t: 'IT 인프라', k8d: 'Proxmox GPU 패스스루(VFIO), Nutanix, Infoblox DNS·DHCP, Veeam 백업, Ruckus WLAN, VDI, Active Directory, Flask',
+    k8w: '쓴 곳: 대학 정보인프라팀, 집 서버',
+    k9t: '하드웨어', k9d: '수랭식 멀티 GPU 워크스테이션, Prusa 3D 프린터(수리, 교정, 로봇 부품 출력), 로봇 기구 정비(스프로킷, 아이들러, 홀 센서, 충전 접점)',
+    k9w: '쓴 곳: 집 서버, 현장 로봇 정비',
+    k10t: '집에서, AI 코딩 에이전트와 함께', k10d: 'llama.cpp·Strata 모델 서빙, Python 게이트웨이, Docker, Home Assistant, ESPHome(ESP32-S3), Whisper, TypeScript·Three.js, PWA',
+    k10w: '쓴 곳: 집 AI 서버, Stack-chan, 앱과 게임. 코드는 에이전트가 쓰고, 설계·테스트·운영은 제가 합니다',
     exp_h: '경력', e1b: '위드로봇, 포항', e1s: 'AI 로보틱스 엔지니어, 현장 적용·소프트웨어 · 2024 – 현재',
     e2b: '한동대학교', e2s: 'IT 인프라 엔지니어 · 2024', e3b: 'Momenta Pharmaceuticals, 미국 케임브리지', e3s: '데스크톱 지원 엔지니어 · 2016',
     edu_h: '학력과 그 밖의 것', d1b: '한동대학교 컴퓨터공학·전자공학 학사', d1s: '2023 졸업 (Anabin H+ 대학)',
