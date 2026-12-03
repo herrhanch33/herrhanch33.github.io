@@ -373,7 +373,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
           <p class="meta" data-i18n="c3m">2025 · five high-risk zones of a steelworks</p>
           <dl class="steps">
             <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c3p">20 inspection robots had to be installed and accepted in five high-risk zones: raw-material silos, a reclaimer, a stacker, an ironmaking plant and coke ovens. They send video, thermal images and sound over private LTE.</dd>
-            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c3d">As part of the installation team I installed and calibrated robots, their control PCs and LTE routers, and tracked commissioning issues until they were closed. I also measured the LTE links on site, which showed the limit was the carrier's shared base station, not our modems.</dd>
+            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c3d">As part of the installation team I installed and calibrated robots, their control PCs and LTE routers, and tracked commissioning issues until they were closed. I also measured the LTE links on site with iperf3 and ping, which showed the limit was the carrier's shared base station, not our modems.</dd>
             <dt data-i18n="lbl_r">Result</dt><dd class="res" data-i18n="c3r">The team closed 38 commissioning issues and passed factory acceptance in May 2025. In 2026 we added eight more robots at a blast furnace, and robots from this fleet ran three live demos for the customer's investment review.</dd>
           </dl>
         </div>
@@ -394,8 +394,8 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
           <h3 data-i18n="c2h">Gave an explosion-proof robot a thermal camera with 16 times the pixels</h3>
           <p class="meta" data-i18n="c2m">Aug 2026 – now · robot for a coal-fired power plant</p>
           <dl class="steps">
-            <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c2p">The robot's 160×120 thermal sensor had to give way to a 640×480 radiometric camera (0 to 300 °C). The camera came with only a vendor C++ SDK, the robot runs Python on an embedded ARM board, and everything downstream had to keep working unchanged.</dd>
-            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c2d">I wrote the capture service: a thin C layer and a Python binding around the SDK, cross-compiled for the robot's board. It keeps the old file format, recovers by itself when the USB link drops (down to power-cycling the hub port) and runs as a systemd service with a watchdog. It passed code review into the main codebase.</dd>
+            <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c2p">The robot's 160×120 thermal sensor (FLIR Lepton 3.5) had to give way to a 640×480 radiometric camera (i3system TE-EV1, 0 to 300 °C). The camera came with only a vendor C++ SDK, the robot runs Python on a Qualcomm QCS610 board (aarch64), and everything downstream had to keep working unchanged.</dd>
+            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c2d">I wrote the capture service: a C shim and a Python ctypes binding around the SDK, cross-compiled for aarch64. It keeps the old file format, recovers by itself when the USB link drops (down to power-cycling the hub port) and runs as a systemd service with a watchdog. It passed code review into the main codebase.</dd>
             <dt data-i18n="lbl_r">Result</dt><dd class="res" data-i18n="c2r">Zero unplanned restarts in a 66-hour soak test and in a 48-hour run on two robots at 3,600 thermal frames an hour. I then brought up robots 2 and 3 and wrote the installation manual for new units.</dd>
           </dl>
         </div>
@@ -404,7 +404,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
           <div class="px-l"><p data-i18n="f2a"><b>160×120</b> before</p><p data-i18n="f2b"><b>640×480</b> after, 0–300 °C</p></div>
           <ol class="chain">
             <li data-i18n="f2n1">Thermal camera over USB</li>
-            <li class="hotn" data-i18n="f2n2">My C layer and Python binding<small>around the vendor's C++ SDK</small></li>
+            <li class="hotn" data-i18n="f2n2">My C shim and ctypes binding<small>around the vendor's C++ SDK</small></li>
             <li class="hotn" data-i18n="f2n3">My capture service<small>watchdog, USB recovery, systemd</small></li>
             <li data-i18n="f2n4">Image files and live video<small>same format as before</small></li>
             <li data-i18n="f2n5">Uploader and data lake, unchanged</li>
@@ -416,11 +416,17 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
       <h3 class="sub" data-i18n="rest_h">Also at Withrobot</h3>
       <ol class="log">
         <li><time data-i18n="t3">Jul 2026 – now</time>
-          <div><h4 data-i18n="l3h">Data lead in a manufacturing-AI consortium</h4>
+          <div><h4 data-i18n="l3h">Data-schema validation lead in a manufacturing-AI consortium</h4>
           <p data-i18n="l3p">Checked a 184-item training-data specification against 380 GB of field data and raised the achievable coverage from <span class="num">27 % to 74 %</span>.</p></div></li>
         <li><time data-i18n="t4">Apr – May 2026</time>
           <div><h4 data-i18n="l4h">Three live demos for an investment review</h4>
           <p data-i18n="l4p">Spent a weekend stabilising seven robot units, then demonstrated them to the customer's strategy office and investment committee.</p></div></li>
+        <li><time data-i18n="te">2024 – now</time>
+          <div><h4 data-i18n="leh">Fault detection that runs on the robot</h4>
+          <p data-i18n="lep">Deployed our researchers' sound and thermal models on the robot's Qualcomm board (SNPE) to catch failing rollers, bearings and belts. For one review I moved the pipeline to a PC (TensorFlow) and ran <span class="num">669,555 sound files</span> in about 2.5 hours, then analysed more than 9,000 misses and false alarms for retraining.</p></div></li>
+        <li><time data-i18n="tm">2025 – 2026</time>
+          <div><h4 data-i18n="lmh">A live copy of our data lake for a customer</h4>
+          <p data-i18n="lmp">Built a read-only mirror of the data lake (OpenSearch and MinIO) in MongoDB for a customer's monitoring system: three Docker services, 3.5 million records with <span class="num">0 mismatches</span>, lag under 5 seconds.</p></div></li>
         <li><time data-i18n="tg">2025 – now</time>
           <div><h4 data-i18n="lgh">A four-legged robot for remote panel inspection</h4>
           <p data-i18n="lgp">Got root access on two Unitree Go2 robots, added a remote-controlled arm and our sensor kit, built the browser remote control and tested Wi-Fi links <span class="num">beyond 300 m</span>. Shown at WAO 2025 and in an unmanned-substation pilot.</p></div></li>
@@ -451,10 +457,10 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
             <dl class="build">
               <dt data-i18n="b1t">Inside</dt><dd data-i18n="b1d">Two 22-core Xeon CPUs, 144 GB of memory, two RTX 3090 linked with NVLink, a 2,000 W power supply</dd>
               <dt data-i18n="b2t">Cooling</dt><dd data-i18n="b2d">One water loop over both CPUs and both GPUs: D5 pump, flow meter, external radiator with 12 fans</dd>
-              <dt data-i18n="b4t">Speed</dt><dd data-i18n="b4d">27 → about 120 tokens per second on the same hardware, by measuring engines instead of guessing</dd>
+              <dt data-i18n="b4t">Speed</dt><dd data-i18n="b4d">43 → 211 tokens per second on short answers, same model and hardware, after I benchmarked serving engines and switched to Strata</dd>
               <dt data-i18n="b5t">Safety</dt><dd data-i18n="b5d">448 automated checks before every change; backup restore tested, 0 differences</dd>
             </dl>
-            <div class="foot"><span class="state" data-i18n="private">Private</span><span class="tag">Linux, Docker, Proxmox, local LLMs, Home Assistant</span></div>
+            <div class="foot"><span class="state" data-i18n="private">Private</span><span class="tag">Linux, Proxmox, Docker, llama.cpp and Strata, Python</span></div>
           </div>
         </article>
 
@@ -523,10 +529,12 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
         <p data-i18n="bio2">I want to work in Germany next, and later study for a master's there. I'm learning German with an app I built for my wife and me.</p>
         <h3 style="margin-top:32px" data-i18n="tools_h">Tools I use</h3>
         <dl class="skillset">
-          <dt data-i18n="sg1t">On site</dt><dd data-i18n="sg1d">Installation and commissioning, acceptance tests, fault finding from logs, customer demos, manuals</dd>
-          <dt data-i18n="sg2t">Robot software</dt><dd data-i18n="sg2d">Linux, systemd, Python, C++, cross-compiling for ARM, ROS 2 (user)</dd>
-          <dt data-i18n="sg3t">Sensors and AI</dt><dd data-i18n="sg3d">Thermal (LWIR) and RGB cameras, sound, edge AI on Qualcomm, PyTorch</dd>
-          <dt data-i18n="sg4t">Networks and data</dt><dd data-i18n="sg4d">LTE / 5G, NAT, firewalls, Docker, MongoDB, OpenSearch, Proxmox</dd>
+          <dt data-i18n="sg1t">On site</dt><dd data-i18n="sg1d">Installation and commissioning, factory acceptance tests, punch lists, endurance and certification tests (EMC, explosion-proof), fault finding from logs, customer demos, manuals</dd>
+          <dt data-i18n="sg2t">Robot software</dt><dd data-i18n="sg2d">Linux on Qualcomm QCS610 (aarch64), systemd, Python, C++, ctypes and C shims, cross-compiling, SNPE, RTSP, RS-485, ROS 2, Unitree Go2 SDK, WebRTC</dd>
+          <dt data-i18n="sg3t">Sensors</dt><dd data-i18n="sg3d">i3system TE-EV1 and FLIR Lepton thermal cameras (LWIR), Sony IMX334 RGB, acoustic arrays, LiDAR, RealSense</dd>
+          <dt data-i18n="sg4t">Edge AI</dt><dd data-i18n="sg4d">PyTorch, TensorFlow, YOLO, U-Net, DeepLabV3, SoundNet, OpenCV, building and labelling datasets, error analysis</dd>
+          <dt data-i18n="sg5t">Data</dt><dd data-i18n="sg5d">MongoDB, OpenSearch, MinIO (S3), HDF5, Docker Compose, schema audits</dd>
+          <dt data-i18n="sg6t">Networks</dt><dd data-i18n="sg6d">5G and private LTE, NAT and port forwarding, firewalls, iperf3, LACP, Proxmox</dd>
         </dl>
       </div>
       <div>
@@ -590,16 +598,16 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     f1a: '<b>498 km</b> 목표 500 km, 78일, 317,059 사이클', f1b: '<b>1–2 A</b> 전진: 정상 구동', f1c: '<b>12.9 A</b> 후진: 10회 중 10회 잠김',
     f1cap: '원격 주행 시험 10회의 구동 전류.',
     c2h: '방폭 로봇의 열화상 카메라를 화소 16배짜리로 바꿨습니다', c2m: '2026.08 – 현재 · 석탄화력발전소용 로봇',
-    c2p: '로봇의 160×120 열화상 센서를 640×480 방사형 카메라(0–300 °C)로 바꿔야 했어요. 카메라에는 제조사의 C++ SDK만 있었고, 로봇은 임베디드 ARM 보드에서 Python으로 돌아가며, 뒤쪽 시스템은 모두 그대로 동작해야 했습니다.',
-    c2d: '수집 서비스를 직접 만들었어요. SDK를 감싸는 얇은 C 계층과 Python 바인딩을 로봇 보드용으로 크로스 컴파일했습니다. 기존 파일 형식을 그대로 지키고, USB 연결이 끊기면 허브 포트 전원을 껐다 켜는 것까지 스스로 복구하며, 워치독이 달린 systemd 서비스로 돌아갑니다. 코드 리뷰를 거쳐 메인 코드에 들어갔어요.',
+    c2p: '로봇의 160×120 열화상 센서(FLIR Lepton 3.5)를 640×480 방사형 카메라(i3system TE-EV1, 0–300 °C)로 바꿔야 했어요. 카메라에는 제조사의 C++ SDK만 있었고, 로봇은 Qualcomm QCS610 보드(aarch64)에서 Python으로 돌아가며, 뒤쪽 시스템은 모두 그대로 동작해야 했습니다.',
+    c2d: '수집 서비스를 직접 만들었어요. SDK를 감싸는 C shim과 Python ctypes 바인딩을 aarch64용으로 크로스 컴파일했습니다. 기존 파일 형식을 그대로 지키고, USB 연결이 끊기면 허브 포트 전원을 껐다 켜는 것까지 스스로 복구하며, 워치독이 달린 systemd 서비스로 돌아갑니다. 코드 리뷰를 거쳐 메인 코드에 들어갔어요.',
     c2r: '66시간 연속 시험과, 로봇 두 대로 시간당 열화상 3,600장을 찍은 48시간 시험에서 예기치 않은 재시작 0회. 그 뒤 2호기와 3호기를 셋업하고 신규 로봇용 설치 매뉴얼을 썼어요.',
     f2a: '<b>160×120</b> 이전', f2b: '<b>640×480</b> 이후, 0–300 °C',
-    f2n1: 'USB 열화상 카메라', f2n2: '제가 만든 C 계층과 Python 바인딩<small>제조사 C++ SDK를 감쌉니다</small>', f2n3: '제가 만든 수집 서비스<small>워치독, USB 복구, systemd</small>',
+    f2n1: 'USB 열화상 카메라', f2n2: '제가 만든 C shim과 ctypes 바인딩<small>제조사 C++ SDK를 감쌉니다</small>', f2n3: '제가 만든 수집 서비스<small>워치독, USB 복구, systemd</small>',
     f2n4: '이미지 파일과 실시간 영상<small>기존과 같은 형식</small>', f2n5: '업로더와 데이터 레이크, 변경 없음',
     f2cap: '센서 크기는 실제 비율이에요. 그 아래는 프레임 하나가 지나가는 길이고, 채워진 점이 제가 만든 부분입니다.',
     c3h: '제철소에서 로봇 20대의 공장 인수 시험 통과에 참여했습니다', c3m: '2025 · 제철소 고위험 구역 5곳',
     c3p: '점검 로봇 20대를 고위험 구역 5곳에 설치하고 인수 시험을 통과해야 했어요. 원료 사일로, 리클레이머, 스태커, 제선 공정, 코크스 오븐입니다. 로봇은 영상, 열화상, 소리를 사설 LTE로 보냅니다.',
-    c3d: '설치 팀의 일원으로 로봇과 제어 PC, LTE 라우터를 설치하고 교정했고, 시운전 이슈를 끝까지 추적했어요. 현장에서 LTE 링크도 직접 재서, 병목이 우리 모뎀이 아니라 통신사의 공용 기지국이라는 것을 보여 줬습니다.',
+    c3d: '설치 팀의 일원으로 로봇과 제어 PC, LTE 라우터를 설치하고 교정했고, 시운전 이슈를 끝까지 추적했어요. 현장에서 LTE 링크도 iperf3와 ping으로 직접 재서, 병목이 우리 모뎀이 아니라 통신사의 공용 기지국이라는 것을 보여 줬습니다.',
     c3r: '팀이 시운전 이슈 38건을 해결하고 2025년 5월 공장 인수 시험을 통과했어요. 2026년에는 고로에 8대를 더 설치했고, 이 플릿의 로봇으로 고객사 투자 심의 라이브 시연을 세 번 했습니다.',
     f3n1: '로봇 10대<small>영상, 열화상, 소리</small>', f3n2: '로봇마다 LTE 모뎀<small>5–9 Mbps, 손실 16–24 %</small>', f3n3: '통신사 공용 기지국<small>10대 합계 24.1 Mbps: 여기가 한계</small>',
     f3n4: '공장 통신망', f3n5: '제어 PC와 운전 화면',
@@ -609,8 +617,12 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     lgp: 'Unitree Go2 두 대의 루트 권한을 얻고, 원격 조종 팔과 사내 센서 키트를 달고, 브라우저 원격 조종을 만들고, <span class="num">300 m가 넘는</span> Wi-Fi 링크를 시험했어요. WAO 2025와 무인 변전소 실증에서 시연했습니다.',
     tp: '2025', lph: '제1저자 논문과 특허 출원',
     lpp: '편광 영상으로 젖은 바닥을 찾는 방법(KIEE 2025, F1 0.73, 재현율 0.86). 학습 방법은 제가 공동발명자인 특허로 출원됐어요.',
-    t3: '2026.07 – 현재', l3h: '제조 AI 컨소시엄 데이터 담당',
+    t3: '2026.07 – 현재', l3h: '제조 AI 컨소시엄 데이터 스키마 검증 리드',
     l3p: '184개 항목의 학습 데이터 명세를 380 GB 현장 데이터와 맞춰 보고, 달성 가능한 범위를 <span class="num">27 %에서 74 %</span>로 올렸어요.',
+    te: '2024 – 현재', leh: '로봇 위에서 돌아가는 고장 감지',
+    lep: '연구원들이 만든 음향·열화상 모델을 로봇의 Qualcomm 보드(SNPE)에 배포해 롤러, 베어링, 벨트 고장을 잡습니다. 한 검토를 위해 같은 파이프라인을 PC(TensorFlow)로 옮겨 <span class="num">음향 파일 669,555건</span>을 약 2.5시간에 돌리고, 미탐·오탐 9,000건 이상을 분석해 재학습 방향을 잡았어요.',
+    tm: '2025 – 2026', lmh: '고객사를 위한 데이터 레이크 실시간 복사본',
+    lmp: '사내 데이터 레이크(OpenSearch + MinIO)를 고객사 모니터링 시스템용 MongoDB 읽기 전용 미러로 만들었어요. Docker 서비스 3개, 350만 건에 <span class="num">불일치 0건</span>, 지연 5초 미만.',
     t4: '2026.04 – 05', l4h: '투자 심의를 위한 라이브 시연 3회',
     l4p: '주말 동안 로봇 7대를 안정화한 뒤, 고객사 전략 부서와 투자 심의에서 시연했어요.',
     t6: '2024.11', l6h: '위드로봇 포항 입사', l6p: '포항 사무소 상주 엔지니어: 고객사 현장의 설치·시운전과, 로봇 뒤의 소프트웨어와 데이터.',
@@ -621,7 +633,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     srv_p: '사진 속 컴퓨터를 직접 설계하고 조립했어요. 커스텀 수랭 루프까지요. 여기서 큰 오픈 AI 모델을 집에서 돌립니다. 그 위에서 Claude 같은 작업 공간을 운영해요. AI 에이전트가 샌드박스 안에서 제 프로젝트를 고치고, 위험한 단계 전에는 물어보고, 모든 변경을 되돌릴 수 있어요. 음성 비서와, 제 컴퓨터들을 실시간으로 보여 주는 3D 디지털 트윈도 있어요.',
     b1t: '구성', b1d: '22코어 Xeon CPU 2개, 메모리 144 GB, NVLink로 연결한 RTX 3090 두 장, 2,000 W 파워',
     b2t: '냉각', b2d: 'CPU 두 개와 GPU 두 장을 한 루프로: D5 펌프, 유량계, 팬 12개짜리 외장 라디에이터',
-    b4t: '속도', b4d: '같은 하드웨어에서 초당 27 → 약 120 토큰, 추측 대신 측정으로 엔진 선택',
+    b4t: '속도', b4d: '짧은 답변 기준 초당 43 → 211 토큰. 같은 모델과 하드웨어에서 서빙 엔진을 직접 벤치마크해 Strata로 교체',
     b5t: '안전', b5d: '변경마다 자동 검사 448개, 백업 복원 시험 차이 0',
     private: '비공개', open_app: '앱 열기', play: '해 보기', see_site: '사이트 보기',
     mw_alt: '말씀암송 앱 첫 화면: 캐릭터와 레벨 막대',
@@ -644,10 +656,12 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     bio1: '보스턴 지역에서 12년을 살다가 대학을 다니러 한국에 돌아왔어요. 그 뒤로 IT 인프라 일을 했고, 최근 2년은 중공업 현장에서 로봇과 일하고 있어요.',
     bio2: '다음에는 독일에서 일하고, 나중에는 그곳에서 석사 공부도 하고 싶어요. 아내와 함께 쓰려고 만든 앱으로 독일어를 배우고 있어요.',
     tools_h: '쓰는 도구',
-    sg1t: '현장', sg1d: '설치·시운전, 인수 시험, 로그 기반 고장 분석, 고객 시연, 매뉴얼',
-    sg2t: '로봇 소프트웨어', sg2d: 'Linux, systemd, Python, C++, ARM 크로스 컴파일, ROS 2(사용자)',
-    sg3t: '센서와 AI', sg3d: '열화상(LWIR)·RGB 카메라, 음향, Qualcomm 엣지 AI, PyTorch',
-    sg4t: '네트워크와 데이터', sg4d: 'LTE / 5G, NAT, 방화벽, Docker, MongoDB, OpenSearch, Proxmox',
+    sg1t: '현장', sg1d: '설치·시운전, 공장 인수 시험(FAT), 펀치리스트, 내구·인증 시험(EMC, 방폭), 로그 기반 고장 분석, 고객 시연, 매뉴얼',
+    sg2t: '로봇 소프트웨어', sg2d: 'Linux(Qualcomm QCS610, aarch64), systemd, Python, C++, ctypes·C shim, 크로스 컴파일, SNPE, RTSP, RS-485, ROS 2, Unitree Go2 SDK, WebRTC',
+    sg3t: '센서', sg3d: 'i3system TE-EV1·FLIR Lepton 열화상 카메라(LWIR), Sony IMX334 RGB, 음향 어레이, LiDAR, RealSense',
+    sg4t: '엣지 AI', sg4d: 'PyTorch, TensorFlow, YOLO, U-Net, DeepLabV3, SoundNet, OpenCV, 데이터셋 구축·라벨링, 오류 분석',
+    sg5t: '데이터', sg5d: 'MongoDB, OpenSearch, MinIO(S3), HDF5, Docker Compose, 스키마 감사',
+    sg6t: '네트워크', sg6d: '5G·사설 LTE, NAT·포트포워딩, 방화벽, iperf3, LACP, Proxmox',
     exp_h: '경력', e1b: '위드로봇, 포항', e1s: 'AI 로보틱스 엔지니어, 현장 적용·소프트웨어 · 2024 – 현재',
     e2b: '한동대학교', e2s: 'IT 인프라 엔지니어 · 2024', e3b: 'Momenta Pharmaceuticals, 미국 케임브리지', e3s: '데스크톱 지원 엔지니어 · 2016',
     edu_h: '학력과 그 밖의 것', d1b: '한동대학교 컴퓨터공학·전자공학 학사', d1s: '2023 졸업 (Anabin H+ 대학)',
