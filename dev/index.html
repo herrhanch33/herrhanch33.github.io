@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Draft: Chang Hee Han · Robotics deployment engineer</title>
+<meta name="description" content="Chang Hee (Joseph) Han, robotics deployment engineer in Korea: inspection robots in steelworks, thermal cameras, edge AI. Looking for robot deployment, integration and application engineering roles in Germany.">
+<meta name="theme-color" content="#F2F3EF">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://herrhanch33.github.io/">
+<meta property="og:title" content="Chang Hee Han · Robotics deployment engineer">
+<meta property="og:description" content="I take inspection robots out of the lab and into steelworks. Looking for robot deployment and integration roles in Germany.">
+<meta property="og:image" content="https://herrhanch33.github.io/assets/site/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g'%3E%3Cstop offset='0' stop-color='%2320104A'/%3E%3Cstop offset='.25' stop-color='%237A1A86'/%3E%3Cstop offset='.5' stop-color='%23D9346A'/%3E%3Cstop offset='.75' stop-color='%23F47A2A'/%3E%3Cstop offset='1' stop-color='%23FFD24A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='25' fill='%23fff'%3ECH%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="../assets/site/img/server.jpg">
+<link rel="apple-touch-icon" href="../assets/site/img/icon-180.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Chang Hee Han","alternateName":["Joseph Han","한창희"],"jobTitle":"Robotics deployment engineer","url":"https://herrhanch33.github.io/","address":{"@type":"PostalAddress","addressLocality":"Pohang","addressCountry":"KR"},"knowsLanguage":["en","ko"],"sameAs":["https://www.linkedin.com/in/chang-hee-han","https://github.com/herrhanch33"]}</script>
+<script>
+// Set theme and language before first paint, so the page does not flash.
+(function () {
+  var r = document.documentElement, t = null, l = null;
+  try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+  if (t) r.dataset.theme = t;
+  if (!l) l = (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en';
+  r.lang = l;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Gaegu:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F3EF; --paper-2:#E8EAE4; --ink:#16181B; --muted:#5A6169; --rule:#D5D8D1;
+  --hot:#D94A16; --card:#FFFFFF; --lens-bg:#0E0F12; --live:#1F8456;
+  --heat:linear-gradient(90deg,#20104A,#7A1A86 25%,#D9346A 50%,#F47A2A 75%,#FFD24A);
+  --radius-lg:22px; --radius-sm:12px; --wrap:1120px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#121417; --paper-2:#1A1D21; --ink:#ECEDE9; --muted:#A0A7AE; --rule:#2B2F35; --card:#1A1D21; --hot:#FF7A3D; --live:#5FD39B;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#121417; --paper-2:#1A1D21; --ink:#ECEDE9; --muted:#A0A7AE; --rule:#2B2F35; --card:#1A1D21; --hot:#FF7A3D; --live:#5FD39B;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Bricolage Grotesque","IBM Plex Sans KR",system-ui,sans-serif; font-optical-sizing:auto;
+  font-size:1.0625rem; line-height:1.6; -webkit-font-smoothing:antialiased;
+}
+:lang(ko) body{word-break:keep-all; line-height:1.7}
+:lang(ko) h1,:lang(ko) h2{letter-spacing:-.035em}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hot); outline-offset:3px; border-radius:6px}
+img{max-width:100%; height:auto; display:block}
+.wrap{max-width:var(--wrap); margin:0 auto; padding-inline:24px}
+@media (max-width:600px){.wrap{padding-inline:16px}}
+.note{font-family:"Gaegu",cursive; color:var(--hot); font-size:1.35rem; line-height:1.15}
+
+/* Top bar */
+.top{display:flex; align-items:center; justify-content:space-between; gap:14px; padding-block:20px}
+.brand{display:flex; align-items:center; gap:12px; text-decoration:none; font-weight:650; white-space:nowrap}
+.brand .mark{width:36px; height:36px; border-radius:50%; background:var(--heat); display:grid; place-items:center; color:#fff; font-size:.8rem; font-weight:700}
+.top nav{display:flex; gap:22px; font-size:.95rem}
+.top nav a{text-decoration:none; color:var(--muted)}
+.top nav a:hover{color:var(--ink)}
+.tools{display:flex; align-items:center; gap:8px}
+.chip{display:inline-flex; align-items:center; gap:6px; height:38px; padding:0 14px; border-radius:999px; border:1px solid var(--rule); background:var(--card); color:var(--ink); font:inherit; font-size:.9rem; font-weight:600; cursor:pointer}
+.chip:hover{border-color:var(--ink)}
+.chip svg{width:17px; height:17px}
+.chip svg[hidden]{display:none}
+.chip.icon{width:38px; padding:0; justify-content:center}
+@media (max-width:860px){
+  .top{flex-wrap:wrap; padding-block:16px 4px}
+  .top nav{order:3; width:100%; gap:24px; border-top:1px solid var(--rule); margin-top:2px}
+  .top nav a{padding-block:12px}
+}
+.pill{display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border-radius:999px; font-weight:600; font-size:.98rem; text-decoration:none; border:1.5px solid var(--ink); transition:background .15s, color .15s}
+.pill.solid{background:var(--ink); color:var(--paper)}
+.pill.solid:hover{background:transparent; color:var(--ink)}
+.pill.line:hover{background:var(--ink); color:var(--paper)}
+.pill.small{padding:8px 14px; font-size:.9rem}
+
+/* Hero */
+.hero{display:grid; grid-template-columns:1.05fr 1fr; gap:56px; align-items:center; padding-block:44px 56px}
+@media (max-width:900px){
+  .hero{display:flex; flex-direction:column; gap:0; padding-block:20px 56px}
+  .hero-text{display:contents}
+  .status{order:1; align-self:flex-start}
+  .hero h1{order:2; margin:18px 0 20px}
+  .lens-wrap{order:3; margin-bottom:28px}
+  .lede{order:4} .hero .cta{order:5} .facts{order:6}
+}
+.status{display:inline-flex; align-items:center; gap:10px; font-size:.92rem; color:var(--muted); border:1px solid var(--rule); background:var(--card); padding:8px 16px 8px 12px; border-radius:999px}
+.status i{width:8px; height:8px; border-radius:50%; background:#2FA36B; box-shadow:0 0 0 4px rgba(47,163,107,.2)}
+h1{font-size:clamp(2.5rem,6vw,4.4rem); line-height:1.04; letter-spacing:-.025em; font-weight:700; font-variation-settings:"wdth" 82; margin:22px 0}
+:lang(ko) h1{font-size:clamp(2.2rem,5vw,3.6rem); line-height:1.18}
+.lede{font-size:1.15rem; color:var(--muted); max-width:34em; margin:0 0 30px}
+.lede strong{color:var(--ink); font-weight:600}
+.cta{display:flex; flex-wrap:wrap; gap:12px}
+.facts{margin:30px 0 0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:8px 26px; color:var(--muted); font-size:.95rem}
+.facts b{color:var(--ink); font-weight:650}
+
+/* Thermal lens */
+.lens-wrap{position:relative}
+.lens{position:relative; margin:0; border-radius:var(--radius-lg); overflow:hidden; background:var(--lens-bg); aspect-ratio:4/3.1; touch-action:pan-y; cursor:crosshair}
+@supports not (aspect-ratio:1/1){.lens::before{content:""; display:block; padding-top:77.5%}}
+.lens img{position:absolute; top:0; left:0; width:100%; height:100%; object-fit:cover; object-position:42% 55%; -webkit-user-drag:none; user-select:none}
+.lens .heat{-webkit-clip-path:circle(var(--r,110px) at var(--x,54%) var(--y,44%)); clip-path:circle(var(--r,110px) at var(--x,54%) var(--y,44%))}
+.lens .ring{position:absolute; left:var(--x,54%); top:var(--y,44%); width:calc(var(--r,110px)*2); height:calc(var(--r,110px)*2); transform:translate(-50%,-50%); border-radius:50%; border:1.5px solid rgba(255,255,255,.75); pointer-events:none}
+.lens .ring::before,.lens .ring::after{content:""; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); background:rgba(255,255,255,.75)}
+.lens .ring::before{width:18px; height:1.5px}
+.lens .ring::after{width:1.5px; height:18px}
+.scale{position:absolute; left:16px; bottom:14px; display:flex; align-items:center; gap:8px; color:#fff; font-size:.78rem; opacity:.9}
+.scale b{font-weight:400}
+.scale span{display:block; width:110px; height:7px; border-radius:4px; background:var(--heat)}
+.lens-note{position:absolute; top:-58px; right:8px; display:flex; align-items:flex-start; gap:6px; pointer-events:none; text-align:right}
+.lens-note svg{width:34px; height:52px; margin-top:6px; color:var(--hot); flex:none}
+@media (max-width:900px){.lens-note{position:static; justify-content:flex-end; margin-bottom:6px}.lens-note svg{display:none}}
+.cap{font-size:.9rem; color:var(--muted); margin:12px 0 0}
+
+/* What I am looking for */
+.seek{display:grid; grid-template-columns:repeat(4,1fr); margin:0; border-top:1px solid var(--rule)}
+.seek div{padding:20px 20px 24px 0}
+.seek div+div{padding-left:20px; border-left:1px solid var(--rule)}
+.seek dt{font-size:.9rem; color:var(--muted); margin-bottom:4px}
+.seek dd{margin:0; font-weight:550; line-height:1.4}
+@media (max-width:900px){
+  .seek{grid-template-columns:1fr 1fr}
+  .seek div:nth-child(3){padding-left:0; border-left:0}
+  .seek div:nth-child(n+3){border-top:1px solid var(--rule)}
+}
+@media (max-width:520px){
+  .seek{grid-template-columns:1fr}
+  .seek div{padding:14px 0 16px}
+  .seek div+div{padding-left:0; border-left:0; border-top:1px solid var(--rule)}
+}
+
+/* Sections */
+section{padding-block:72px; border-top:1px solid var(--rule)}
+.sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:20px; flex-wrap:wrap; margin-bottom:34px}
+h2{font-size:clamp(1.9rem,3.6vw,2.6rem); letter-spacing:-.02em; line-height:1.1; font-weight:700; font-variation-settings:"wdth" 85; margin:0}
+.sec-head p{margin:0; color:var(--muted); max-width:36em}
+
+/* Case studies */
+.sec-head a{text-underline-offset:3px}
+.case{display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:start; padding-block:44px; border-top:1px solid var(--rule)}
+.sec-head + .case{border-top:0; padding-top:0}
+.case h3{font-size:clamp(1.5rem,2.7vw,2rem); line-height:1.14; letter-spacing:-.018em; font-weight:700; font-variation-settings:"wdth" 88; margin:0 0 10px; max-width:19em}
+:lang(ko) .case h3{line-height:1.3}
+.case .meta{color:var(--muted); font-size:.95rem; margin:0 0 22px}
+.steps{margin:0; display:grid; grid-template-columns:6.5em 1fr; gap:14px 18px}
+.steps dt{color:var(--muted); font-size:.92rem; padding-top:3px}
+.steps dd{margin:0; max-width:40em}
+.steps .res{font-weight:550}
+.fig{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius-lg); padding:24px 24px 20px}
+.fig p{margin:0}
+.fig .cap{margin-top:18px}
+.track{height:14px; border-radius:7px; background:var(--paper-2); overflow:hidden}
+.track span{display:block; height:100%; width:99.6%; border-radius:7px 0 0 7px; background:var(--heat)}
+.fig .big{margin-top:10px; color:var(--muted)}
+.big b,.amps-l b,.px-l b{color:var(--ink); font-size:1.4rem; font-weight:700; font-variation-settings:"wdth" 85; letter-spacing:-.01em; margin-right:6px}
+.amps{display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:end; height:132px; margin-top:26px; border-bottom:1.5px solid var(--rule)}
+.amps div{height:100%; display:flex; align-items:flex-end}
+.amps i{display:block; width:100%; border-radius:8px 8px 0 0; background:var(--muted); opacity:.45}
+.amps .bad i{background:var(--hot); opacity:1}
+.amps-l,.px-l{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:10px; font-size:.94rem; color:var(--muted)}
+.amps-l b,.px-l b{display:block; margin:0}
+.px{display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:end}
+.px span{display:block; border-radius:4px}
+.px .old{width:40px; height:30px; border:1.5px solid var(--muted)}
+.px .new{width:160px; max-width:100%; aspect-ratio:4/3; background:var(--heat)}
+.chain{list-style:none; margin:26px 0 0; padding:0}
+.fig > .chain:first-child{margin-top:0}
+.chain li{position:relative; padding:0 0 16px 28px; line-height:1.4}
+.chain li:last-child{padding-bottom:0}
+.chain li::before{content:""; position:absolute; left:2px; top:.3em; width:11px; height:11px; border-radius:50%; border:2px solid var(--muted); background:var(--card); z-index:1}
+.chain li::after{content:""; position:absolute; left:8px; top:.3em; bottom:-.3em; width:1.5px; background:var(--rule)}
+.chain li:last-child::after{display:none}
+.chain .hotn{font-weight:600}
+.chain .hotn::before{border-color:var(--hot); background:var(--hot)}
+.chain small{display:block; color:var(--muted); font-weight:400; font-size:.9rem}
+.sub{font-size:1.3rem; letter-spacing:-.01em; margin:56px 0 6px}
+@media (max-width:900px){
+  .case{display:flex; flex-direction:column; gap:0; padding-block:36px}
+  .case > div:first-child{display:contents}
+  .case h3{order:1} .case .meta{order:2} .case .fig{order:3; margin-bottom:24px} .case .steps{order:4}
+}
+@media (min-width:601px) and (max-width:900px){.case .fig{max-width:540px}}
+@media (max-width:520px){.steps{grid-template-columns:1fr; gap:2px} .steps dd{margin-bottom:14px} .steps dd:last-child{margin-bottom:0} .fig{padding:20px 18px 18px}}
+
+/* Field log */
+.log{list-style:none; margin:0; padding:0}
+.log li{display:grid; grid-template-columns:150px 1fr; gap:28px; padding-block:22px; border-bottom:1px solid var(--rule)}
+.log li:first-child{padding-top:14px}
+.log time{font-variant-numeric:tabular-nums; color:var(--muted); font-size:.95rem; padding-top:3px}
+.log h4{margin:0 0 4px; font-size:1.15rem; font-weight:650; letter-spacing:-.01em}
+.log p{margin:0; color:var(--muted); max-width:44em}
+.log .num{color:var(--ink); font-weight:650}
+@media (max-width:640px){.log li{grid-template-columns:1fr; gap:4px}}
+
+/* Projects */
+.how{background:var(--paper-2); border-radius:var(--radius-sm); padding:16px 18px; margin:0 0 30px; max-width:52em}
+.how p{margin:0; font-size:.98rem}
+.grid{display:grid; grid-template-columns:repeat(6,1fr); gap:20px}
+.proj{background:var(--card); border:1px solid var(--rule); border-radius:var(--radius-lg); overflow:hidden; display:flex; flex-direction:column}
+.proj .body{padding:20px 22px 22px; display:flex; flex-direction:column; gap:10px; flex:1}
+.proj h3{margin:0; font-size:1.3rem; letter-spacing:-.01em; line-height:1.25}
+.proj p{margin:0; color:var(--muted); font-size:.98rem}
+.proj .foot{margin-top:auto; padding-top:8px; display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; font-size:.9rem}
+.tag{color:var(--muted)}
+.state{font-size:.85rem; padding:5px 12px; border-radius:999px; border:1px solid var(--rule); color:var(--muted)}
+.shot{background:var(--paper-2); display:flex; justify-content:center; overflow:hidden}
+.shot.photo{height:320px; background:#0E0F12}
+.shot.photo img{width:100%; height:100%; object-fit:cover}
+.span-6{grid-column:span 6}
+.feature{flex-direction:row}
+.feature .shot{flex:1.2; min-height:380px; height:auto}
+.feature .body{flex:1}
+.build{display:grid; grid-template-columns:auto 1fr; gap:4px 16px; margin:4px 0 0; font-size:.95rem}
+.build dt{color:var(--muted)}
+.build dd{margin:0}
+@media (max-width:900px){
+  .grid{grid-template-columns:1fr 1fr}
+  .span-6{grid-column:span 2}
+  .feature{flex-direction:column}
+  .feature .shot{flex:none; height:300px; min-height:0}
+}
+@media (min-width:601px) and (max-width:900px){ .lens{aspect-ratio:16/9} }
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr; gap:16px}
+  .span-6{grid-column:auto}
+  .shot.photo,.feature .shot{height:260px}
+  .proj .body{padding:18px 18px 20px}
+  section{padding-block:52px}
+  .sec-head{margin-bottom:24px}
+  .lens-note{font-size:1.2rem}
+}
+
+@media (min-width:901px){.feature.rev{flex-direction:row-reverse} .feature.rev .shot{flex:.8}}
+.minis{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:18px}
+.mini{display:flex; gap:16px; align-items:flex-start; background:var(--card); border:1px solid var(--rule); border-radius:var(--radius-lg); padding:14px}
+.mini img{width:88px; height:88px; flex:none; border-radius:14px; object-fit:cover; object-position:top; background:var(--paper-2)}
+.mini img.mid{object-position:center}
+.mini h4{margin:2px 0 4px; font-size:1.05rem; line-height:1.25; letter-spacing:-.01em}
+.mini p{margin:0 0 8px; color:var(--muted); font-size:.92rem; line-height:1.45}
+.mini a{font-weight:600; font-size:.92rem; text-underline-offset:3px}
+.mini .tag{font-size:.88rem}
+@media (max-width:900px){.minis{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.minis{grid-template-columns:1fr}}
+
+/* About */
+.about{display:grid; grid-template-columns:1fr 1fr; gap:56px}
+@media (max-width:900px){.about{grid-template-columns:1fr; gap:36px}}
+.about h3{font-size:1.1rem; margin:0 0 12px}
+.cv{list-style:none; margin:0; padding:0}
+.cv li{padding-block:12px; border-bottom:1px solid var(--rule)}
+.cv b{display:block; font-weight:650}
+.cv span{color:var(--muted); font-size:.95rem}
+.skillset{display:grid; grid-template-columns:9em 1fr; gap:12px 16px; margin:0}
+.skillset dt{color:var(--muted); font-size:.95rem; padding-top:1px}
+.skillset dd{margin:0}
+@media (max-width:520px){.skillset{grid-template-columns:1fr; gap:2px} .skillset dd{margin-bottom:12px}}
+.bio p{margin:0 0 16px; max-width:36em}
+
+/* Contact */
+.contact{padding-block:84px 96px}
+@media (max-width:600px){.contact{padding-block:60px 72px}}
+.contact h2{font-size:clamp(2.2rem,5vw,3.6rem); max-width:14em}
+.contact p{color:var(--muted); max-width:36em; margin:18px 0 28px}
+footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--muted); font-size:.88rem}
+</style>
+</head>
+<body>
+<p style="margin:0; padding:8px 16px; background:#D94A16; color:#fff; font:600 14px/1.4 system-ui,sans-serif; text-align:center">Draft for review. The live page has not changed.</p>
+<header class="wrap top">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true">CH</span><span data-i18n="name">Chang Hee Han</span></a>
+  <nav aria-label="Sections">
+    <a href="#work" data-i18n="nav_log">Work</a>
+    <a href="#projects" data-i18n="nav_proj">Projects</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="chip" id="lang" type="button" aria-label="한국어로 보기">한국어</button>
+    <button class="chip icon" id="theme" type="button" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div class="hero-text">
+      <span class="status"><i aria-hidden="true"></i><span data-i18n="status">Open to roles in Germany</span></span>
+      <h1 data-i18n="h1">I take inspection robots out of the lab and into steelworks.</h1>
+      <p class="lede" data-i18n="lede">I'm Chang Hee (Joseph) Han, a robotics deployment engineer in Pohang, Korea. For two years I have deployed inspection robots in steel plants and a power plant, and in one steelworks I was part of the team that installed a fleet of <strong>28 robots</strong>. I commission them on site, integrate their cameras and networks, write software for them and find the cause when something fails. Now I want to do this work in Germany.</p>
+      <div class="cta">
+        <a class="pill solid" href="mailto:hansy0281@gmail.com">hansy0281@gmail.com</a>
+        <a class="pill line" href="#work" data-i18n="see_work">See my work</a>
+      </div>
+      <ul class="facts">
+        <li data-i18n="fact1"><b>28 robots</b> in the steelworks fleet I helped install</li>
+        <li data-i18n="fact2"><b>498 of 500 km</b> in an accredited endurance test</li>
+        <li data-i18n="fact3"><b>0 restarts</b> in a 66-hour soak test</li>
+      </ul>
+    </div>
+
+    <div class="lens-wrap">
+      <div class="lens-note note" aria-hidden="true">
+        <span data-i18n="lens_note">move or tap on the photo:<br>false colour, like my thermal cameras</span>
+        <svg viewBox="0 0 34 52" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 C 26 10, 30 26, 16 47"/><path d="M11 39 L 16 47 L 24 42"/></svg>
+      </div>
+      <figure class="lens" id="lens">
+        <img src="../assets/site/img/server.jpg" alt="The water-cooled AI server I built at home, lit blue" width="1600" height="901" fetchpriority="high" draggable="false" data-i18n-alt="lens_alt">
+        <img class="heat" src="../assets/site/img/server-heat.jpg" alt="" aria-hidden="true" width="1200" height="676" draggable="false">
+        <span class="ring" aria-hidden="true"></span>
+        <span class="scale" aria-hidden="true"><b data-i18n="cool">cool</b><span></span><b data-i18n="hot">hot</b></span>
+      </figure>
+      <p class="cap" data-i18n="lens_cap">The AI server I built at home. The circle maps brightness to an ironbow palette, the same false colour my LWIR cameras use. It is a photo, not a thermal reading.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <dl class="seek">
+      <div><dt data-i18n="seek1t">Looking for</dt><dd data-i18n="seek1d">Robot deployment, technical support, field service and test roles</dd></div>
+      <div><dt data-i18n="seek2t">Where</dt><dd data-i18n="seek2d">Germany. I will relocate from Korea.</dd></div>
+      <div><dt data-i18n="seek3t">Work permit</dt><dd data-i18n="seek3d">EU Blue Card with an offer. My degree is rated H+ in Anabin.</dd></div>
+      <div><dt data-i18n="seek4t">Languages</dt><dd data-i18n="seek4d">English (native level), Korean (native), German (beginner)</dd></div>
+    </dl>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="work_h">Work</h2>
+        <p data-i18n="work_p">Three jobs at Withrobot from start to finish, then the rest in short. The robots are my employer's <a href="https://withrobot.com/WiralBot">WiralBot</a> and StationBot.</p>
+      </div>
+
+      <article class="case">
+        <div>
+          <h3 data-i18n="c1h">Found why a robot stopped 2 km short of a 500 km test</h3>
+          <p class="meta" data-i18n="c1m">Jul – Sep 2026 · accredited national test lab</p>
+          <dl class="steps">
+            <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c1p">A national test lab ran our wire robot back and forth on a 5 m track towards 500 km. After 78 days, at 498 km, it stopped on its own stall protection.</dd>
+            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c1d">I had set it up with remote access and log monitoring, so I could test it from a distance. Ten remote drive tests agreed: forward ran free at 1–2 A, reverse locked at up to 12.9 A at any speed, heating from 39 to 67 °C in 3.5 seconds.</dd>
+            <dt data-i18n="lbl_r">Result</dt><dd class="res" data-i18n="c1r">A one-page conclusion: the drive locks in reverse; the software, serial link, motor driver and track are ruled out. The robot is ready to resume from its saved count, so a second run continues from 498 km.</dd>
+          </dl>
+        </div>
+        <div class="fig">
+          <div class="track" role="img" aria-label="498 of 500 km"><span></span></div>
+          <p class="big" data-i18n="f1a"><b>498 km</b> of 500, in 78 days and 317,059 cycles</p>
+          <div class="amps" aria-hidden="true"><div><i style="height:11.6%"></i></div><div class="bad"><i style="height:100%"></i></div></div>
+          <div class="amps-l"><p data-i18n="f1b"><b>1–2 A</b> forward: runs free</p><p data-i18n="f1c"><b>12.9 A</b> reverse: locked in 10 of 10 tests</p></div>
+          <p class="cap" data-i18n="f1cap">Drive current in the ten remote drive tests.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3 data-i18n="c3h">Helped take 20 robots through factory acceptance in a steelworks</h3>
+          <p class="meta" data-i18n="c3m">2025 · five high-risk zones of a steelworks</p>
+          <dl class="steps">
+            <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c3p">20 inspection robots had to be installed and accepted in five high-risk zones: raw-material silos, a reclaimer, a stacker, an ironmaking plant and coke ovens. They send video, thermal images and sound over private LTE.</dd>
+            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c3d">As part of the installation team I installed and calibrated robots, their control PCs and LTE routers, and tracked commissioning issues until they were closed. I also measured the LTE links on site, which showed the limit was the carrier's shared base station, not our modems.</dd>
+            <dt data-i18n="lbl_r">Result</dt><dd class="res" data-i18n="c3r">The team closed 38 commissioning issues and passed factory acceptance in May 2025. In 2026 we added eight more robots at a blast furnace, and robots from this fleet ran three live demos for the customer's investment review.</dd>
+          </dl>
+        </div>
+        <div class="fig">
+          <ol class="chain">
+            <li data-i18n="f3n1">Ten robots<small>video, thermal images, sound</small></li>
+            <li data-i18n="f3n2">An LTE modem on each robot<small>5–9 Mbps, 16–24 % loss</small></li>
+            <li class="hotn" data-i18n="f3n3">The carrier's shared base station<small>24.1 Mbps for all ten robots: the limit</small></li>
+            <li data-i18n="f3n4">Plant network</li>
+            <li data-i18n="f3n5">Control PC and operator screen</li>
+          </ol>
+          <p class="cap" data-i18n="f3cap">The data path I measured on site. The filled dot is where it was limited.</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <div>
+          <h3 data-i18n="c2h">Gave an explosion-proof robot a thermal camera with 16 times the pixels</h3>
+          <p class="meta" data-i18n="c2m">Aug 2026 – now · robot for a coal-fired power plant</p>
+          <dl class="steps">
+            <dt data-i18n="lbl_p">Problem</dt><dd data-i18n="c2p">The robot's 160×120 thermal sensor had to give way to a 640×480 radiometric camera (0 to 300 °C). The camera came with only a vendor C++ SDK, the robot runs Python on an embedded ARM board, and everything downstream had to keep working unchanged.</dd>
+            <dt data-i18n="lbl_d">What I did</dt><dd data-i18n="c2d">I wrote the capture service: a thin C layer and a Python binding around the SDK, cross-compiled for the robot's board. It keeps the old file format, recovers by itself when the USB link drops (down to power-cycling the hub port) and runs as a systemd service with a watchdog. It passed code review into the main codebase.</dd>
+            <dt data-i18n="lbl_r">Result</dt><dd class="res" data-i18n="c2r">Zero unplanned restarts in a 66-hour soak test and in a 48-hour run on two robots at 3,600 thermal frames an hour. I then brought up robots 2 and 3 and wrote the installation manual for new units.</dd>
+          </dl>
+        </div>
+        <div class="fig">
+          <div class="px" aria-hidden="true"><div><span class="old"></span></div><div><span class="new"></span></div></div>
+          <div class="px-l"><p data-i18n="f2a"><b>160×120</b> before</p><p data-i18n="f2b"><b>640×480</b> after, 0–300 °C</p></div>
+          <ol class="chain">
+            <li data-i18n="f2n1">Thermal camera over USB</li>
+            <li class="hotn" data-i18n="f2n2">My C layer and Python binding<small>around the vendor's C++ SDK</small></li>
+            <li class="hotn" data-i18n="f2n3">My capture service<small>watchdog, USB recovery, systemd</small></li>
+            <li data-i18n="f2n4">Image files and live video<small>same format as before</small></li>
+            <li data-i18n="f2n5">Uploader and data lake, unchanged</li>
+          </ol>
+          <p class="cap" data-i18n="f2cap">Sensor size to scale, then the path of one frame. The filled dots are the parts I wrote.</p>
+        </div>
+      </article>
+
+      <h3 class="sub" data-i18n="rest_h">Also at Withrobot</h3>
+      <ol class="log">
+        <li><time data-i18n="t3">Jul 2026 – now</time>
+          <div><h4 data-i18n="l3h">Data lead in a manufacturing-AI consortium</h4>
+          <p data-i18n="l3p">Checked a 184-item training-data specification against 380 GB of field data and raised the achievable coverage from <span class="num">27 % to 74 %</span>.</p></div></li>
+        <li><time data-i18n="t4">Apr – May 2026</time>
+          <div><h4 data-i18n="l4h">Three live demos for an investment review</h4>
+          <p data-i18n="l4p">Spent a weekend stabilising seven robot units, then demonstrated them to the customer's strategy office and investment committee.</p></div></li>
+        <li><time data-i18n="tg">2025 – now</time>
+          <div><h4 data-i18n="lgh">A four-legged robot for remote panel inspection</h4>
+          <p data-i18n="lgp">Got root access on two Unitree Go2 robots, added a remote-controlled arm and our sensor kit, built the browser remote control and tested Wi-Fi links <span class="num">beyond 300 m</span>. Shown at WAO 2025 and in an unmanned-substation pilot.</p></div></li>
+        <li><time data-i18n="tp">2025</time>
+          <div><h4 data-i18n="lph">First-author paper and a patent application</h4>
+          <p data-i18n="lpp">Finding wet floors with polarization imaging (KIEE 2025, F1 0.73, recall 0.86). The training method is filed as a patent with me as co-inventor.</p></div></li>
+        <li><time data-i18n="t6">Nov 2024</time>
+          <div><h4 data-i18n="l6h">Joined Withrobot in Pohang</h4>
+          <p data-i18n="l6p">Resident engineer of the Pohang office: deployments at customer sites, plus the software and data behind the robots.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 data-i18n="proj_h">Things I build at home</h2>
+        <p data-i18n="proj_p">Evenings and weekends, for my family, my church and myself.</p>
+      </div>
+      <div class="how"><p data-i18n="how"><strong>How these are made:</strong> I built the hardware myself. For the software, AI coding agents write the code; I decide what to build, set the rules, test everything on real devices and real people, and keep it running.</p></div>
+
+      <div class="grid">
+        <article class="proj span-6 feature">
+          <div class="shot photo"><img src="../assets/site/img/server.jpg" width="1600" height="901" alt="Inside the server: water blocks, tubing and reservoir lit blue" decoding="async" style="object-position:47% 48%; transform:scale(1.35)" data-i18n-alt="srv_alt"></div>
+          <div class="body">
+            <h3 data-i18n="srv_h">My AI server, built and water-cooled by hand</h3>
+            <p data-i18n="srv_p">I designed and built the machine in the photo, including its custom water loop, and run a large open AI model on it at home. On top I run a workspace like Claude's: AI agents edit my projects in a sandbox, ask before risky steps and can undo every change. It also has a voice assistant and a 3D digital twin that shows my computers live.</p>
+            <dl class="build">
+              <dt data-i18n="b1t">Inside</dt><dd data-i18n="b1d">Two 22-core Xeon CPUs, 144 GB of memory, two RTX 3090 linked with NVLink, a 2,000 W power supply</dd>
+              <dt data-i18n="b2t">Cooling</dt><dd data-i18n="b2d">One water loop over both CPUs and both GPUs: D5 pump, flow meter, external radiator with 12 fans</dd>
+              <dt data-i18n="b4t">Speed</dt><dd data-i18n="b4d">27 → about 120 tokens per second on the same hardware, by measuring engines instead of guessing</dd>
+              <dt data-i18n="b5t">Safety</dt><dd data-i18n="b5d">448 automated checks before every change; backup restore tested, 0 differences</dd>
+            </dl>
+            <div class="foot"><span class="state" data-i18n="private">Private</span><span class="tag">Linux, Docker, Proxmox, local LLMs, Home Assistant</span></div>
+          </div>
+        </article>
+
+        <article class="proj span-6 feature rev">
+          <div class="shot photo" style="background:#151618"><img src="../assets/site/img/stackchan.jpg" width="800" height="1040" alt="Stack-chan desk robot showing its simple blue face" decoding="async" style="object-fit:contain" data-i18n-alt="sc_alt"></div>
+          <div class="body">
+            <h3 data-i18n="sc_h">Stack-chan, a desk robot I talk to</h3>
+            <p data-i18n="sc_p">A small robot kit I assembled and turned into a voice assistant for my desk. It listens, sends my question to the AI model on my server and speaks the answer.</p>
+            <dl class="build">
+              <dt data-i18n="s1t">Speed</dt><dd data-i18n="s1d">Speech to text in about 1 second, down from about 10</dd>
+              <dt data-i18n="s2t">Privacy</dt><dd data-i18n="s2d">Speech recognition and the AI model both run at home; nothing goes to the cloud</dd>
+              <dt data-i18n="s3t">Languages</dt><dd data-i18n="s3d">English and Korean</dd>
+            </dl>
+            <div class="foot"><span class="state" data-i18n="private">Private</span><span class="tag">ESPHome, ESP32-S3, Whisper, Home Assistant</span></div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="sub" data-i18n="apps_h">Apps and games</h3>
+      <div class="minis">
+        <article class="mini">
+          <img src="../assets/site/img/memorizeword.jpg" width="375" height="812" alt="The verse app's home screen with a cartoon character and level bar" decoding="async" data-i18n-alt="mw_alt">
+          <div><h4 data-i18n="mw_h">Bible-verse game for my church</h4>
+          <p data-i18n="mw_p">Members learn the church's 42 memory verses through short games, a daily quiz and 100 levels. Works offline and syncs across phones.</p>
+          <a href="https://herrhanch33.github.io/memorizeword/" data-i18n="open_app">Open the app</a></div>
+        </article>
+        <article class="mini">
+          <img src="../assets/site/img/learngerman.jpg" width="375" height="812" alt="The German app's home screen with daily lesson and exercise types" decoding="async" data-i18n-alt="lg_alt">
+          <div><h4 data-i18n="lg_h">German for my wife and me</h4>
+          <p data-i18n="lg_p">Five minutes a day from first sounds to first sentences, with Korean and English meanings. 204 words and phrases, 1,180 recorded clips.</p>
+          <a href="https://herrhanch33.github.io/learngerman/" data-i18n="open_app">Open the app</a></div>
+        </article>
+        <article class="mini">
+          <img src="../assets/site/img/learnprogramming.jpg" width="375" height="812" alt="The learning hub's home screen with today's lesson and daily tasks" decoding="async" data-i18n-alt="lp_alt">
+          <div><h4 data-i18n="lp_h">Learning hub: programming from zero</h4>
+          <p data-i18n="lp_p">Ten minutes a day on how computers, programs and AI work, starting with no code at all. It also links my German and Bible-verse practice in one place.</p>
+          <a href="https://herrhanch33.github.io/learnprogramming/" data-i18n="open_app">Open the app</a></div>
+        </article>
+        <article class="mini">
+          <img class="mid" src="../assets/site/img/david.jpg" width="1440" height="810" alt="DAVID game: the young David walking along a path towards a glowing gate in green hills" decoding="async" data-i18n-alt="dv_alt">
+          <div><h4 data-i18n="dv_h">DAVID, a 3D Bible-story game</h4>
+          <p data-i18n="dv_p">A browser game in English and Korean that retells Bible stories as playable chapters, made for families and a church group.</p>
+          <span class="tag" data-i18n="dv_tag">Private. 1,637 automated tests, 38 levels</span></div>
+        </article>
+        <article class="mini">
+          <img class="mid" src="../assets/site/img/robotrush.jpg" width="375" height="812" alt="Robot Rush: a crowd of small teal robots running towards plus and minus gates" decoding="async" data-i18n-alt="rr_alt">
+          <div><h4 data-i18n="rr_h">Steve's Robot Rush</h4>
+          <p data-i18n="rr_p">A phone game: steer through the right gates, grow a robot army and beat the Glitch Boss.</p>
+          <a href="https://herrhanch33.github.io/game1/" data-i18n="play">Play it</a></div>
+        </article>
+        <article class="mini">
+          <img src="../assets/site/img/steve.jpg" width="640" height="1120" alt="Steve, a teal cartoon robot mascot" decoding="async" data-i18n-alt="st_alt">
+          <div><h4 data-i18n="st_h">Steve Tests AI</h4>
+          <p data-i18n="st_p">Short videos testing what my home AI can really do, with every number tied to its setup.</p>
+          <a href="https://herrhanch33.github.io/steve-tests-ai/" data-i18n="see_site">See the site</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="bio">
+        <h2 data-i18n="about_h">About me</h2>
+        <p style="margin-top:24px" data-i18n="bio1">I lived in the Boston area for twelve years, then came back to Korea for university. Since then I have worked in IT infrastructure and, for the last two years, with robots in heavy industry.</p>
+        <p data-i18n="bio2">I want to work in Germany next, and later study for a master's there. I'm learning German with an app I built for my wife and me.</p>
+        <h3 style="margin-top:32px" data-i18n="tools_h">Tools I use</h3>
+        <dl class="skillset">
+          <dt data-i18n="sg1t">On site</dt><dd data-i18n="sg1d">Installation and commissioning, acceptance tests, fault finding from logs, customer demos, manuals</dd>
+          <dt data-i18n="sg2t">Robot software</dt><dd data-i18n="sg2d">Linux, systemd, Python, C++, cross-compiling for ARM, ROS 2 (user)</dd>
+          <dt data-i18n="sg3t">Sensors and AI</dt><dd data-i18n="sg3d">Thermal (LWIR) and RGB cameras, sound, edge AI on Qualcomm, PyTorch</dd>
+          <dt data-i18n="sg4t">Networks and data</dt><dd data-i18n="sg4d">LTE / 5G, NAT, firewalls, Docker, MongoDB, OpenSearch, Proxmox</dd>
+        </dl>
+      </div>
+      <div>
+        <h3 data-i18n="exp_h">Experience</h3>
+        <ul class="cv">
+          <li><b data-i18n="e1b">Withrobot, Pohang</b><span data-i18n="e1s">AI robotics engineer, deployment and software · 2024 – now</span></li>
+          <li><b data-i18n="e2b">Handong Global University</b><span data-i18n="e2s">IT infrastructure engineer · 2024</span></li>
+          <li><b data-i18n="e3b">Momenta Pharmaceuticals, Cambridge MA</b><span data-i18n="e3s">Desktop support engineer · 2016</span></li>
+        </ul>
+        <h3 style="margin-top:28px" data-i18n="edu_h">Education and more</h3>
+        <ul class="cv">
+          <li><b data-i18n="d1b">B.S. Computer Science &amp; Electronics Engineering</b><span data-i18n="d1s">Handong Global University, 2023 (rated H+ in Anabin)</span></li>
+          <li><b data-i18n="d2b">First-author paper</b><span data-i18n="d2s">Floor moisture detection with polarization imaging, KIEE 2025</span></li>
+          <li><b data-i18n="d6b">Patent application, co-inventor</b><span data-i18n="d6s">Training a neural network to detect moisture from polarization images, 2025</span></li>
+          <li><b data-i18n="d5b">Poster and live demo</b><span data-i18n="d5s">Perceptor-WiralBot, a wire-driven edge-AI robot, KROS RED Show 2026</span></li>
+          <li><b data-i18n="d3b">Languages</b><span data-i18n="d3s">English (native level), Korean (native), German (beginner)</span></li>
+          <li><b data-i18n="d4b">Republic of Korea Marine Corps</b><span data-i18n="d4s">Communications specialist, honourably discharged</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2 data-i18n="c_h">Hiring someone to deploy and integrate robots at customer sites?</h2>
+      <p data-i18n="c_p">I'm looking for my next role in Germany and can start after my notice period and a Blue Card. Write to me and I'll send my CV.</p>
+      <div class="cta">
+        <a class="pill solid" href="mailto:hansy0281@gmail.com?subject=Your%20CV">hansy0281@gmail.com</a>
+        <a class="pill line" href="https://www.linkedin.com/in/chang-hee-han">LinkedIn</a>
+        <a class="pill line" href="https://github.com/herrhanch33">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><span data-i18n="foot">© 2026 Chang Hee Han · Pohang, Korea · Updated December 2026</span></footer>
+
+<script>
+(() => {
+  const KO = {
+    name: '한창희',
+    nav_log: '경력', nav_proj: '프로젝트', nav_about: '소개', nav_contact: '연락',
+    see_work: '한 일 보기',
+    status: '독일 일자리를 찾고 있어요',
+    h1: '연구실의 점검 로봇을 제철소에서 실제로 일하게 만듭니다.',
+    lede: '포항에서 일하는 로보틱스 엔지니어 한창희(Joseph)입니다. 2년 동안 제철소와 발전소에 점검 로봇을 설치하고 시운전해 왔어요. 그중 한 제철소에는 팀과 함께 <strong>로봇 28대</strong>를 설치했습니다. 카메라와 통신망을 통합하고, 소프트웨어를 만들고, 고장이 나면 원인을 찾습니다. 이제 이 일을 독일에서 하고 싶습니다.',
+    fact1: '설치에 참여한 제철소 플릿 <b>로봇 28대</b>', fact2: '공인 내구 시험 <b>500 km 중 498 km</b>', fact3: '66시간 연속 시험 <b>재시작 0회</b>',
+    seek1t: '찾는 일', seek1d: '로봇 현장 적용, 기술 지원, 필드 서비스, 시험 직무',
+    seek2t: '어디서', seek2d: '독일. 한국에서 이주할 수 있어요.',
+    seek3t: '취업 비자', seek3d: '채용되면 EU 블루카드 발급 가능. 학위는 Anabin H+ 등급입니다.',
+    seek4t: '언어', seek4d: '영어(원어민 수준), 한국어(모국어), 독일어(초급)',
+    lens_note: '사진 위에서 움직이거나 눌러 보세요:<br>제 열화상 카메라 같은 가짜 색', cool: '차가움', hot: '뜨거움',
+    lens_cap: '집에서 직접 만든 AI 서버예요. 원 안은 밝기를 아이언보우 색으로 바꾼 것으로, 제가 다루는 열화상 카메라와 같은 색이에요. 실제 온도가 아니라 사진입니다.',
+    lens_alt: '집에서 직접 만든 수랭식 AI 서버, 파란 조명',
+    work_h: '한 일', work_p: '위드로봇에서 한 일 세 가지를 처음부터 끝까지, 나머지는 짧게 적었어요. 로봇은 회사 제품인 <a href="https://withrobot.com/WiralBot">WiralBot</a>과 StationBot입니다.',
+    lbl_p: '문제', lbl_d: '제가 한 일', lbl_r: '결과',
+    c1h: '500 km 시험에서 2 km를 남기고 멈춘 로봇, 원인을 찾았습니다', c1m: '2026.07 – 09 · 국가 공인 시험기관',
+    c1p: '공인 시험기관에서 와이어 로봇이 5 m 트랙을 왕복하며 500 km를 목표로 달렸어요. 78일째, 498 km에서 구속 보호 로직으로 스스로 멈췄습니다.',
+    c1d: '원격 접속과 로그 모니터링을 미리 갖춰 두어서, 멀리서도 직접 시험할 수 있었어요. 원격 주행 시험 10회의 결과가 모두 같았습니다. 전진은 1–2 A로 문제없이 돌고, 후진은 속도와 상관없이 최대 12.9 A에서 잠기며, 3.5초 만에 39 °C에서 67 °C로 뜨거워졌어요.',
+    c1r: '한 장짜리 결론: 구동부가 후진에서 잠기며, 소프트웨어·시리얼 통신·모터 드라이버·트랙은 원인이 아닙니다. 저장된 횟수에서 이어 달리도록 준비해 두어서, 2차 시험은 498 km부터 이어 갑니다.',
+    f1a: '<b>498 km</b> 목표 500 km, 78일, 317,059 사이클', f1b: '<b>1–2 A</b> 전진: 정상 구동', f1c: '<b>12.9 A</b> 후진: 10회 중 10회 잠김',
+    f1cap: '원격 주행 시험 10회의 구동 전류.',
+    c2h: '방폭 로봇의 열화상 카메라를 화소 16배짜리로 바꿨습니다', c2m: '2026.08 – 현재 · 석탄화력발전소용 로봇',
+    c2p: '로봇의 160×120 열화상 센서를 640×480 방사형 카메라(0–300 °C)로 바꿔야 했어요. 카메라에는 제조사의 C++ SDK만 있었고, 로봇은 임베디드 ARM 보드에서 Python으로 돌아가며, 뒤쪽 시스템은 모두 그대로 동작해야 했습니다.',
+    c2d: '수집 서비스를 직접 만들었어요. SDK를 감싸는 얇은 C 계층과 Python 바인딩을 로봇 보드용으로 크로스 컴파일했습니다. 기존 파일 형식을 그대로 지키고, USB 연결이 끊기면 허브 포트 전원을 껐다 켜는 것까지 스스로 복구하며, 워치독이 달린 systemd 서비스로 돌아갑니다. 코드 리뷰를 거쳐 메인 코드에 들어갔어요.',
+    c2r: '66시간 연속 시험과, 로봇 두 대로 시간당 열화상 3,600장을 찍은 48시간 시험에서 예기치 않은 재시작 0회. 그 뒤 2호기와 3호기를 셋업하고 신규 로봇용 설치 매뉴얼을 썼어요.',
+    f2a: '<b>160×120</b> 이전', f2b: '<b>640×480</b> 이후, 0–300 °C',
+    f2n1: 'USB 열화상 카메라', f2n2: '제가 만든 C 계층과 Python 바인딩<small>제조사 C++ SDK를 감쌉니다</small>', f2n3: '제가 만든 수집 서비스<small>워치독, USB 복구, systemd</small>',
+    f2n4: '이미지 파일과 실시간 영상<small>기존과 같은 형식</small>', f2n5: '업로더와 데이터 레이크, 변경 없음',
+    f2cap: '센서 크기는 실제 비율이에요. 그 아래는 프레임 하나가 지나가는 길이고, 채워진 점이 제가 만든 부분입니다.',
+    c3h: '제철소에서 로봇 20대의 공장 인수 시험 통과에 참여했습니다', c3m: '2025 · 제철소 고위험 구역 5곳',
+    c3p: '점검 로봇 20대를 고위험 구역 5곳에 설치하고 인수 시험을 통과해야 했어요. 원료 사일로, 리클레이머, 스태커, 제선 공정, 코크스 오븐입니다. 로봇은 영상, 열화상, 소리를 사설 LTE로 보냅니다.',
+    c3d: '설치 팀의 일원으로 로봇과 제어 PC, LTE 라우터를 설치하고 교정했고, 시운전 이슈를 끝까지 추적했어요. 현장에서 LTE 링크도 직접 재서, 병목이 우리 모뎀이 아니라 통신사의 공용 기지국이라는 것을 보여 줬습니다.',
+    c3r: '팀이 시운전 이슈 38건을 해결하고 2025년 5월 공장 인수 시험을 통과했어요. 2026년에는 고로에 8대를 더 설치했고, 이 플릿의 로봇으로 고객사 투자 심의 라이브 시연을 세 번 했습니다.',
+    f3n1: '로봇 10대<small>영상, 열화상, 소리</small>', f3n2: '로봇마다 LTE 모뎀<small>5–9 Mbps, 손실 16–24 %</small>', f3n3: '통신사 공용 기지국<small>10대 합계 24.1 Mbps: 여기가 한계</small>',
+    f3n4: '공장 통신망', f3n5: '제어 PC와 운전 화면',
+    f3cap: '현장에서 직접 잰 데이터 경로. 채워진 점이 막히는 곳이에요.',
+    rest_h: '그 밖에 위드로봇에서 한 일',
+    tg: '2025 – 현재', lgh: '배전반 원격 점검용 사족보행 로봇',
+    lgp: 'Unitree Go2 두 대의 루트 권한을 얻고, 원격 조종 팔과 사내 센서 키트를 달고, 브라우저 원격 조종을 만들고, <span class="num">300 m가 넘는</span> Wi-Fi 링크를 시험했어요. WAO 2025와 무인 변전소 실증에서 시연했습니다.',
+    tp: '2025', lph: '제1저자 논문과 특허 출원',
+    lpp: '편광 영상으로 젖은 바닥을 찾는 방법(KIEE 2025, F1 0.73, 재현율 0.86). 학습 방법은 제가 공동발명자인 특허로 출원됐어요.',
+    t3: '2026.07 – 현재', l3h: '제조 AI 컨소시엄 데이터 담당',
+    l3p: '184개 항목의 학습 데이터 명세를 380 GB 현장 데이터와 맞춰 보고, 달성 가능한 범위를 <span class="num">27 %에서 74 %</span>로 올렸어요.',
+    t4: '2026.04 – 05', l4h: '투자 심의를 위한 라이브 시연 3회',
+    l4p: '주말 동안 로봇 7대를 안정화한 뒤, 고객사 전략 부서와 투자 심의에서 시연했어요.',
+    t6: '2024.11', l6h: '위드로봇 포항 입사', l6p: '포항 사무소 상주 엔지니어: 고객사 현장의 설치·시운전과, 로봇 뒤의 소프트웨어와 데이터.',
+    proj_h: '집에서 만드는 것들', proj_p: '저녁과 주말에, 가족과 교회와 저를 위해.',
+    how: '<strong>만드는 방법:</strong> 하드웨어는 제가 직접 만들었어요. 소프트웨어는 AI 코딩 에이전트가 코드를 쓰고, 저는 무엇을 만들지 정하고, 규칙을 세우고, 실제 기기와 사람으로 시험하고, 계속 돌아가게 관리합니다.',
+    srv_alt: '서버 내부: 수랭 블록, 튜브, 리저버, 파란 조명',
+    srv_h: '직접 만든 수랭식 AI 서버',
+    srv_p: '사진 속 컴퓨터를 직접 설계하고 조립했어요. 커스텀 수랭 루프까지요. 여기서 큰 오픈 AI 모델을 집에서 돌립니다. 그 위에서 Claude 같은 작업 공간을 운영해요. AI 에이전트가 샌드박스 안에서 제 프로젝트를 고치고, 위험한 단계 전에는 물어보고, 모든 변경을 되돌릴 수 있어요. 음성 비서와, 제 컴퓨터들을 실시간으로 보여 주는 3D 디지털 트윈도 있어요.',
+    b1t: '구성', b1d: '22코어 Xeon CPU 2개, 메모리 144 GB, NVLink로 연결한 RTX 3090 두 장, 2,000 W 파워',
+    b2t: '냉각', b2d: 'CPU 두 개와 GPU 두 장을 한 루프로: D5 펌프, 유량계, 팬 12개짜리 외장 라디에이터',
+    b4t: '속도', b4d: '같은 하드웨어에서 초당 27 → 약 120 토큰, 추측 대신 측정으로 엔진 선택',
+    b5t: '안전', b5d: '변경마다 자동 검사 448개, 백업 복원 시험 차이 0',
+    private: '비공개', open_app: '앱 열기', play: '해 보기', see_site: '사이트 보기',
+    mw_alt: '말씀암송 앱 첫 화면: 캐릭터와 레벨 막대',
+    mw_h: '교회 말씀 암송 게임', mw_p: '교회 암송 말씀 42구절을 짧은 게임, 매일 퀴즈, 100레벨로 외워요. 오프라인에서도 되고 여러 폰에서 이어집니다.',
+    lg_alt: '독일어 앱 첫 화면: 오늘 배우기와 연습 종류',
+    lg_h: '아내와 함께 배우는 독일어', lg_p: '하루 5분, 첫 소리부터 첫 문장까지. 뜻은 한국어와 영어로. 단어·표현 204개, 녹음 1,180개.',
+    lp_alt: '학습 허브 첫 화면: 오늘의 학습과 할 일',
+    lp_h: '학습 허브: 처음부터 배우는 프로그래밍', lp_p: '하루 10분, 코드 없이 컴퓨터와 프로그램과 AI가 어떻게 일하는지부터. 독일어와 말씀 암송도 한곳에서 이어서 해요.',
+    dv_alt: 'DAVID 게임: 초록 언덕 사이 길을 따라 빛나는 문으로 걸어가는 어린 다윗',
+    dv_h: 'DAVID, 3D 성경 이야기 게임', dv_p: '성경 이야기를 플레이할 수 있는 장으로 다시 들려주는 브라우저 게임이에요. 영어와 한국어, 가족과 교회 모임을 위해 만들었어요.', dv_tag: '비공개. 자동 테스트 1,637개, 레벨 38개',
+    rr_alt: '로봇 러시: 작은 청록색 로봇 무리가 플러스·마이너스 문을 향해 달려가는 장면',
+    rr_h: '스티브의 로봇 러시', rr_p: '폰 게임: 좋은 문을 골라 지나가며 로봇 군단을 키우고 글리치 보스를 물리쳐요.',
+    sc_alt: '파란 얼굴을 띄운 스택짱 책상 로봇',
+    sc_h: '스택짱, 말 거는 책상 로봇', sc_p: '작은 로봇 키트를 직접 조립해 책상 위 음성 비서로 만들었어요. 제 말을 듣고, 질문을 제 서버의 AI 모델에 보내고, 답을 말해 줍니다.',
+    s1t: '속도', s1d: '음성 인식이 약 10초에서 약 1초로', s2t: '개인정보', s2d: '음성 인식과 AI 모델 모두 집에서 실행, 클라우드로 나가는 것 없음', s3t: '언어', s3d: '영어와 한국어',
+    apps_h: '앱과 게임',
+    st_alt: '청록색 만화 로봇 마스코트 스티브',
+    st_h: '스티브가 AI를 시험합니다', st_p: '집 AI가 실제로 무엇을 할 수 있는지 시험하는 짧은 영상. 모든 숫자에 측정 조건을 붙여요.',
+    about_h: '소개',
+    bio1: '보스턴 지역에서 12년을 살다가 대학을 다니러 한국에 돌아왔어요. 그 뒤로 IT 인프라 일을 했고, 최근 2년은 중공업 현장에서 로봇과 일하고 있어요.',
+    bio2: '다음에는 독일에서 일하고, 나중에는 그곳에서 석사 공부도 하고 싶어요. 아내와 함께 쓰려고 만든 앱으로 독일어를 배우고 있어요.',
+    tools_h: '쓰는 도구',
+    sg1t: '현장', sg1d: '설치·시운전, 인수 시험, 로그 기반 고장 분석, 고객 시연, 매뉴얼',
+    sg2t: '로봇 소프트웨어', sg2d: 'Linux, systemd, Python, C++, ARM 크로스 컴파일, ROS 2(사용자)',
+    sg3t: '센서와 AI', sg3d: '열화상(LWIR)·RGB 카메라, 음향, Qualcomm 엣지 AI, PyTorch',
+    sg4t: '네트워크와 데이터', sg4d: 'LTE / 5G, NAT, 방화벽, Docker, MongoDB, OpenSearch, Proxmox',
+    exp_h: '경력', e1b: '위드로봇, 포항', e1s: 'AI 로보틱스 엔지니어, 현장 적용·소프트웨어 · 2024 – 현재',
+    e2b: '한동대학교', e2s: 'IT 인프라 엔지니어 · 2024', e3b: 'Momenta Pharmaceuticals, 미국 케임브리지', e3s: '데스크톱 지원 엔지니어 · 2016',
+    edu_h: '학력과 그 밖의 것', d1b: '한동대학교 컴퓨터공학·전자공학 학사', d1s: '2023 졸업 (Anabin H+ 대학)',
+    d2b: '제1저자 논문', d2s: '편광 영상을 이용한 바닥 수분 검출, KIEE 2025',
+    d3b: '언어', d3s: '영어(원어민 수준), 한국어(모국어), 독일어(초급)',
+    d5b: '포스터와 라이브 데모', d5s: 'Perceptor-WiralBot: 와이어 구동 엣지 AI 로봇, KROS RED Show 2026',
+    d6b: '특허 출원, 공동발명자', d6s: '편광 영상 기반 수분 감지 신경망의 훈련 방법, 2025',
+    d4b: '대한민국 해병대', d4s: '통신병, 만기 전역',
+    c_h: '고객 현장에 로봇을 설치하고 통합할 엔지니어를 찾으시나요?',
+    c_p: '독일에서 다음 일을 찾고 있어요. 지금 회사 퇴사 통보 기간과 블루카드 발급 후에 시작할 수 있어요. 메일 주시면 이력서를 보내 드릴게요.',
+    foot: '© 2026 한창희 · 포항 · 2026년 12월 수정'
+  };
+  const root = document.documentElement;
+  const nodes = [...document.querySelectorAll('[data-i18n]')];
+  const EN = new Map(nodes.map((n) => [n, n.innerHTML]));
+  const altNodes = [...document.querySelectorAll('[data-i18n-alt]')];
+  const EN_ALT = new Map(altNodes.map((n) => [n, n.alt]));
+  const langBtn = document.getElementById('lang');
+  const themeBtn = document.getElementById('theme');
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  const updateTheme = () => {
+    const dark = isDark(), ko = root.lang === 'ko';
+    themeBtn.querySelector('.moon').toggleAttribute('hidden', dark);
+    themeBtn.querySelector('.sun').toggleAttribute('hidden', !dark);
+    themeBtn.setAttribute('aria-label', dark ? (ko ? '밝은 화면으로' : 'Switch to light mode') : (ko ? '어두운 화면으로' : 'Switch to dark mode'));
+    document.querySelector('meta[name="theme-color"]').content = dark ? '#121417' : '#F2F3EF';
+  };
+  const applyLang = (l) => {
+    root.lang = l;
+    for (const n of nodes) { const k = n.dataset.i18n; n.innerHTML = l === 'ko' && KO[k] ? KO[k] : EN.get(n); }
+    for (const n of altNodes) { const k = n.dataset.i18nAlt; n.alt = l === 'ko' && KO[k] ? KO[k] : EN_ALT.get(n); }
+    document.title = l === 'ko' ? '한창희 · 로보틱스 엔지니어' : 'Chang Hee Han · Robotics deployment engineer';
+    langBtn.textContent = l === 'ko' ? 'English' : '한국어';
+    langBtn.setAttribute('aria-label', l === 'ko' ? 'View in English' : '한국어로 보기');
+    langBtn.lang = l === 'ko' ? 'en' : 'ko';
+    updateTheme();
+  };
+  langBtn.addEventListener('click', () => {
+    const l = root.lang === 'ko' ? 'en' : 'ko';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+    applyLang(l);
+  });
+  // Dark mode button: follows the system until pressed, then remembers the choice on this device.
+  themeBtn.addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    updateTheme();
+  });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateTheme);
+  applyLang(root.lang === 'ko' ? 'ko' : 'en');
+
+  // Thermal lens: follows the pointer; one sweep on load unless motion is reduced.
+  const lens = document.getElementById('lens');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const set = (x, y) => { lens.style.setProperty('--x', x + '%'); lens.style.setProperty('--y', y + '%'); };
+  const radius = () => lens.style.setProperty('--r', Math.round(lens.clientWidth * 0.2) + 'px');
+  radius(); addEventListener('resize', radius);
+  let touched = false;
+  const follow = (e) => {
+    touched = true;
+    const b = lens.getBoundingClientRect();
+    set(((e.clientX - b.left) / b.width) * 100, ((e.clientY - b.top) / b.height) * 100);
+  };
+  lens.addEventListener('pointermove', follow);
+  lens.addEventListener('pointerdown', follow);
+  if (!reduce) {
+    const t0 = performance.now(), dur = 2600;
+    const step = (t) => {
+      if (touched) return;
+      const k = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - k, 3);
+      set(22 + e * 32, 66 - e * 22 - Math.sin(e * Math.PI) * 8);
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+})();
+</script>
+</body>
+</html>
