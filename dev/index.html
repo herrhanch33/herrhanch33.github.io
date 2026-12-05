@@ -274,8 +274,15 @@ h2{font-size:clamp(1.9rem,3.6vw,2.6rem); letter-spacing:-.02em; line-height:1.1;
 .core dd{margin:0}
 @media (max-width:620px){.core div{grid-template-columns:1fr}}
 .kit-more{margin-top:6px; border-top:1px solid var(--rule)}
-.kit-more summary{cursor:pointer; padding-block:18px; font-weight:650; font-size:1.1rem; width:fit-content}
-.kit-more summary:hover{color:var(--hot)}
+.kit-more summary{list-style:none; display:flex; align-items:center; gap:10px; width:fit-content; cursor:pointer; margin-block:20px; padding:11px 20px; border:1.5px solid var(--ink); border-radius:999px; font-weight:600; font-size:1rem; transition:background .15s, color .15s}
+.kit-more summary::-webkit-details-marker{display:none}
+.kit-more .mark{font-size:1.25em; font-weight:500; line-height:1; width:.7em; text-align:center}
+.kit-more .mark::before{content:"+"}
+.kit-more[open] .mark::before{content:"−"}
+.kit-more summary:hover{background:var(--ink); color:var(--paper)}
+.kit-more .when-open{display:none}
+.kit-more[open] .when-open{display:inline}
+.kit-more[open] .when-closed{display:none}
 .kit-note{margin:0 0 26px; color:var(--muted); font-size:.95rem}
 .kit{display:grid; grid-template-columns:repeat(3,1fr); gap:26px 40px}
 .kit h4{margin:0 0 5px; font-size:1.1rem; letter-spacing:-.01em}
@@ -465,7 +472,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
         <div><dt data-i18n="q5t">Data and AI</dt><dd data-i18n="q5d">Docker, OpenSearch, MongoDB, MinIO (S3), Qualcomm SNPE, YOLO, OpenCV</dd></div>
       </dl>
       <details class="kit-more">
-        <summary data-i18n="more_s">Every tool I have worked with (about 200)</summary>
+        <summary><span class="mark" aria-hidden="true"></span><span class="when-closed" data-i18n="more_s">Show every tool I have worked with (about 200)</span><span class="when-open" data-i18n="more_c">Hide the full list</span></summary>
         <p class="kit-note" data-i18n="more_p">Hands-on, on real projects. Bold marks what I use most. I am not an expert in every one.</p>
       <div class="kit-part"><h3 data-i18n="kw_h">At work</h3></div>
       <div class="kit">
@@ -696,7 +703,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     bio2: '다음에는 독일에서 일하고, 나중에는 그곳에서 석사 공부도 하고 싶어요. 아내와 함께 쓰려고 만든 앱으로 독일어를 배우고 있어요.',
     tools_h: '다루는 도구',
     tools_p: '회사에서 가장 많이 쓰는 도구입니다.',
-    nav_tools: '도구', more_s: '다뤄 본 도구 전체(약 200개)', more_p: '모두 실제 프로젝트에서 직접 다뤄 본 것들이에요. 굵은 글씨는 가장 많이 쓰는 도구이고, 전부 전문가인 것은 아닙니다.', q1t: '현장', q1d: '설치·시운전, 공장 인수 시험(FAT), 펀치리스트, 내구·소크 시험, 로그 기반 장애 분석', q2t: '로봇 소프트웨어', q2d: 'Linux(Qualcomm QCS610, aarch64), Python, systemd, RTSP 영상, RS-485, Git', q3t: '센서', q3d: '열화상 카메라(FLIR Lepton 3.5, i3system TE-EV1), Sony IMX334 RGB, 음향 어레이', q4t: '네트워크', q4d: '산업용 5G·사설 LTE, iperf3·ping, NAT·포트포워딩', q5t: '데이터·AI', q5d: 'Docker, OpenSearch, MongoDB, MinIO(S3), Qualcomm SNPE, YOLO, OpenCV',
+    nav_tools: '도구', more_s: '다뤄 본 도구 전체 보기 (약 200개)', more_c: '전체 목록 접기', more_p: '모두 실제 프로젝트에서 직접 다뤄 본 것들이에요. 굵은 글씨는 가장 많이 쓰는 도구이고, 전부 전문가인 것은 아닙니다.', q1t: '현장', q1d: '설치·시운전, 공장 인수 시험(FAT), 펀치리스트, 내구·소크 시험, 로그 기반 장애 분석', q2t: '로봇 소프트웨어', q2d: 'Linux(Qualcomm QCS610, aarch64), Python, systemd, RTSP 영상, RS-485, Git', q3t: '센서', q3d: '열화상 카메라(FLIR Lepton 3.5, i3system TE-EV1), Sony IMX334 RGB, 음향 어레이', q4t: '네트워크', q4d: '산업용 5G·사설 LTE, iperf3·ping, NAT·포트포워딩', q5t: '데이터·AI', q5d: 'Docker, OpenSearch, MongoDB, MinIO(S3), Qualcomm SNPE, YOLO, OpenCV',
     kw_h: '회사에서',
     kh_h: '집에서',
     kh_p: '코드는 AI 코딩 에이전트가 쓰고, 설계·테스트·운영은 제가 합니다.',
