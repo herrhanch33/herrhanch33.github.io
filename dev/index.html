@@ -131,26 +131,32 @@ h1{font-size:clamp(2.5rem,6vw,4.4rem); line-height:1.04; letter-spacing:-.025em;
 .robots{margin:0 0 44px}
 .shots{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); grid-template-rows:1fr 1fr; gap:14px}
 .unit{display:flex; align-items:center; gap:20px; padding:14px; background:var(--card); border:1px solid var(--rule); border-radius:var(--radius-lg)}
-.unit.lead{grid-row:1 / 3; gap:28px}
+.unit.lead{grid-row:1 / 3; display:grid; grid-template-columns:minmax(0,660fr) minmax(0,506fr); grid-template-areas:"txt txt" "pic clip" ". vid"; gap:12px 14px; align-content:start; align-items:start}
+.unit.lead .txt{grid-area:txt; padding:4px 4px 2px}
 .unit img{flex:none; width:150px; height:150px; padding:10px; object-fit:contain; background:#fff; border-radius:14px}
-.unit.lead img{width:250px; height:340px; padding:18px}
+.unit.lead img{grid-area:pic; width:100%; height:auto; aspect-ratio:660 / 900}
 .shots .unit img.ph{padding:0; object-fit:cover; background:none}
 .unit h3{margin:0 0 4px; font-size:1.05rem; line-height:1.25; letter-spacing:-.01em; font-weight:700}
 .unit.lead h3{font-size:1.3rem; font-variation-settings:"wdth" 88; margin-bottom:8px}
 .unit h3 span{font-weight:400; color:var(--muted); margin-left:.3em}
 .unit p{margin:0; color:var(--muted); font-size:.92rem; line-height:1.45; max-width:24em}
 .unit.lead p{font-size:1rem}
-.unit p.vid{margin-top:12px; font-size:.92rem}
+.unit .clip{grid-area:clip; width:100%; aspect-ratio:9 / 16; border-radius:14px; overflow:hidden; background:#000}
+.unit .clip iframe{display:block; width:100%; height:100%; border:0}
+.unit p.vid{grid-area:vid; font-size:.85rem; padding:0 2px}
 .unit p.vid a{color:var(--ink); font-weight:600}
 @media (max-width:900px){
   .shots{grid-template-columns:minmax(0,1fr); grid-template-rows:auto}
-  .unit.lead{grid-row:auto}
+  .unit.lead{grid-row:auto; grid-template-columns:286px 219px; justify-content:start}
 }
 @media (max-width:620px){
   .unit{padding:12px; gap:14px}
-  .unit.lead{gap:14px}
+  .unit.lead{grid-template-columns:132px minmax(0,1fr); grid-template-areas:"pic txt" "clip clip" "vid vid"; justify-content:normal}
+  .unit.lead .txt{padding:0}
+  .unit .clip{width:240px; max-width:100%; justify-self:center}
+  .unit p.vid{justify-self:center; text-align:center}
   .unit img{width:104px; height:104px; padding:8px}
-  .unit.lead img{width:132px; height:200px; padding:10px}
+  .unit.lead img{width:132px}
   .unit.lead h3{font-size:1.15rem}
   .unit.lead p{font-size:.92rem}
 }
@@ -401,12 +407,13 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
       <figure class="robots">
         <div class="shots">
           <div class="unit lead">
-            <img class="ph" src="../assets/site/img/lineup-wiralbot-2026-ai.jpg?v=5" width="660" height="900" alt="AI-drawn picture of the WiralBot, 2026 model, front view: a black box-shaped body on a wire, above an orange ring that holds a microphone, a thermal lens and a camera, with a black dome below" decoding="async" loading="lazy" data-i18n-alt="rb_a1">
-            <div>
+            <div class="txt">
               <h3>WiralBot <span data-i18n="rb_y26">2026 model</span></h3>
               <p data-i18n="rb_l26">Inspection robot that travels along a wire. It carries a camera, a thermal camera and a microphone.</p>
-              <p class="vid" data-i18n="rb_vid"><a href="https://www.youtube.com/shorts/1E1TgBtSVbY">Watch it move on the wire</a> (video by LOGIBRIDGE, YouTube)</p>
             </div>
+            <img class="ph" src="../assets/site/img/lineup-wiralbot-2026-ai.jpg?v=5" width="660" height="900" alt="AI-drawn picture of the WiralBot, 2026 model, front view: a black box-shaped body on a wire, above an orange ring that holds a microphone, a thermal lens and a camera, with a black dome below" decoding="async" loading="lazy" data-i18n-alt="rb_a1">
+            <div class="clip"><iframe src="https://www.youtube-nocookie.com/embed/1E1TgBtSVbY" title="Video: the WiralBot moving along its wire" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+            <p class="vid" data-i18n="rb_vid">Video: <a href="https://www.youtube.com/shorts/1E1TgBtSVbY">LOGIBRIDGE on YouTube</a></p>
           </div>
           <div class="unit">
             <img class="ph" src="../assets/site/img/lineup-stationbot-ai.jpg" width="450" height="450" alt="AI-drawn picture of the StationBot: an orange and black camera head with a microphone, a thermal lens and a camera, under a round mounting plate, with a black dome below" decoding="async" loading="lazy" data-i18n-alt="rb_a3">
@@ -696,7 +703,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     lens_alt: '집에서 직접 만든 수랭식 AI 서버, 파란 조명',
     work_h: '한 일', work_p: '위드로봇에서 한 일 세 가지를 처음부터 끝까지, 나머지는 짧게 적었어요. 로봇은 회사 제품인 <a href="https://withrobot.com/WiralBot">WiralBot</a>과 StationBot입니다.',
     lbl_p: '문제', lbl_d: '제가 한 일', lbl_r: '결과',
-    c1h: '500 km 시험에서 2 km를 남기고 멈춘 로봇, 원인을 찾았습니다', rb_a1: 'AI로 그린 WiralBot 2026년형 정면: 와이어에 걸린 검은 상자형 본체, 그 아래 마이크, 열화상 렌즈, 카메라가 달린 주황색 링과 검은 돔', rb_y26: '2026년형', rb_l26: '와이어를 따라 이동하는 점검 로봇이에요. 카메라, 열화상 카메라, 마이크를 달고 있어요.', rb_vid: '<a href="https://www.youtube.com/shorts/1E1TgBtSVbY">와이어 위에서 움직이는 모습 보기</a> (LOGIBRIDGE 영상, YouTube)', rb_a3: 'AI로 그린 StationBot: 마이크, 열화상 렌즈, 카메라가 달린 주황색과 검은색의 카메라 헤드, 위에는 둥근 고정판, 아래에는 검은 돔', rb_ls: '한자리에 고정돼 감시하는 장비예요.', rb_a2: 'WiralBot 2025년형: 위드로봇 로고가 있는 검은 원통 아래에 카메라가 달린 주황색 구', rb_y25: '2025년형', rb_l25: '이전 모델이에요.', rb_cap: '2026년형 WiralBot과 StationBot은 실제 로봇 사진을 바탕으로 AI로 그린 그림이에요. 2025년형 WiralBot은 제가 직접 찍은 사진이에요. 세 로봇 모두 위드로봇 제품이에요.', c1m: '2026.07 – 09 · 국가 공인 시험기관',
+    c1h: '500 km 시험에서 2 km를 남기고 멈춘 로봇, 원인을 찾았습니다', rb_a1: 'AI로 그린 WiralBot 2026년형 정면: 와이어에 걸린 검은 상자형 본체, 그 아래 마이크, 열화상 렌즈, 카메라가 달린 주황색 링과 검은 돔', rb_y26: '2026년형', rb_l26: '와이어를 따라 이동하는 점검 로봇이에요. 카메라, 열화상 카메라, 마이크를 달고 있어요.', rb_vid: '영상: <a href="https://www.youtube.com/shorts/1E1TgBtSVbY">LOGIBRIDGE (YouTube)</a>', rb_a3: 'AI로 그린 StationBot: 마이크, 열화상 렌즈, 카메라가 달린 주황색과 검은색의 카메라 헤드, 위에는 둥근 고정판, 아래에는 검은 돔', rb_ls: '한자리에 고정돼 감시하는 장비예요.', rb_a2: 'WiralBot 2025년형: 위드로봇 로고가 있는 검은 원통 아래에 카메라가 달린 주황색 구', rb_y25: '2025년형', rb_l25: '이전 모델이에요.', rb_cap: '2026년형 WiralBot과 StationBot은 실제 로봇 사진을 바탕으로 AI로 그린 그림이에요. 2025년형 WiralBot은 제가 직접 찍은 사진이에요. 세 로봇 모두 위드로봇 제품이에요.', c1m: '2026.07 – 09 · 국가 공인 시험기관',
     c1p: '공인 시험기관에서 와이어 로봇이 5 m 트랙을 왕복하며 500 km를 목표로 달렸어요. 78일째, 498 km에서 스스로 멈췄습니다.',
     c1d: '원격 접속과 로그 모니터링을 미리 갖춰 두어서 멀리서도 시험할 수 있었어요. 주행 시험 10회의 결과가 모두 같았습니다. 전진은 1–2 A로 문제없이 돌고, 후진은 최대 12.9 A에서 잠겼어요.',
     c1r: '한 장짜리 결론: 구동부가 후진에서 잠기며, 소프트웨어·시리얼 통신·모터 드라이버·트랙은 원인이 아닙니다. 2차 시험은 498 km부터 이어 갈 수 있어요.',
