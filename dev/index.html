@@ -129,10 +129,11 @@ h1{font-size:clamp(2.5rem,6vw,4.4rem); line-height:1.04; letter-spacing:-.025em;
 @media (max-width:900px){.lens-note{position:static; justify-content:flex-end; margin-bottom:6px}.lens-note svg{display:none}}
 .cap{font-size:.9rem; color:var(--muted); margin:12px 0 0}
 .robots{margin:0 0 44px}
-.shots{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); grid-template-rows:1fr 1fr; gap:14px}
+.shots{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px}
 .unit{display:flex; align-items:center; gap:20px; padding:14px; background:var(--card); border:1px solid var(--rule); border-radius:var(--radius-lg)}
-.unit.lead{grid-row:1 / 3; gap:24px}
-.unit.bare{padding:18px 22px}
+.unit.lead{gap:24px}
+.unit.duo img{width:235px; height:356px}
+.unit.duo h3:not(:first-child){margin-top:18px}
 .unit img{flex:none; width:150px; height:150px; padding:10px; object-fit:contain; background:#fff; border-radius:14px}
 .shots .unit img.ph{padding:0; object-fit:cover; background:none}
 .unit h3{margin:0 0 4px; font-size:1.05rem; line-height:1.25; letter-spacing:-.01em; font-weight:700}
@@ -145,15 +146,14 @@ h1{font-size:clamp(2.5rem,6vw,4.4rem); line-height:1.04; letter-spacing:-.025em;
 .unit p.vid, .unit p.more{margin-top:10px; font-size:.85rem}
 .unit p.vid a, .unit p.more a{color:var(--ink); font-weight:600}
 @media (max-width:900px){
-  .shots{grid-template-columns:minmax(0,1fr); grid-template-rows:auto}
-  .unit.lead{grid-row:auto}
+  .shots{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:620px){
   .unit{padding:12px; gap:14px}
   .unit.lead{flex-direction:column-reverse; align-items:stretch}
-  .unit.bare{padding:14px 16px}
   .unit .clip{width:240px; max-width:100%; align-self:center}
   .unit img{width:104px; height:104px; padding:8px}
+  .unit.duo img{width:132px; height:200px}
   .unit.lead h3{font-size:1.15rem}
   .unit.lead p{font-size:.92rem}
 }
@@ -411,22 +411,18 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
               <p class="vid" data-i18n="rb_vid">Video: <a href="https://www.youtube.com/shorts/1E1TgBtSVbY">LOGIBRIDGE on YouTube</a></p>
             </div>
           </div>
-          <div class="unit">
-            <img class="ph" src="../assets/site/img/lineup-wiralbot-2025.jpg" width="400" height="400" alt="WiralBot, 2025 model: a black cylinder with the Withrobot logo above an orange sphere that holds the cameras" decoding="async" loading="lazy" data-i18n-alt="rb_a2">
-            <div>
-              <h3>WiralBot <span data-i18n="rb_y25">2025 model</span></h3>
-              <p data-i18n="rb_l25">The earlier model.</p>
-            </div>
-          </div>
-          <div class="unit bare">
-            <div>
-              <h3>StationBot</h3>
-              <p data-i18n="rb_ls">Watches one place from a fixed mount.</p>
+          <div class="unit duo">
+            <img class="ph" src="../assets/site/img/lineup-demo.jpg" width="310" height="470" alt="Demonstration hall: an orange StationBot unit hangs from a blue lift arm; in front of it a 2025 WiralBot, a black cylinder on an orange sphere, stands on a table beside a screen" decoding="async" loading="lazy" data-i18n-alt="rb_a2">
+            <div class="txt">
+              <h3>StationBot <span data-i18n="rb_ys">2025 version</span></h3>
+              <p data-i18n="rb_ls">On the lift arm. It watches one place from a fixed mount.</p>
               <p class="more" data-i18n="rb_sl"><a href="https://withrobot.com/StationBot">See it on withrobot.com</a></p>
+              <h3>WiralBot <span data-i18n="rb_y25">2025 model</span></h3>
+              <p data-i18n="rb_l25">On the table. The earlier model of the wire robot.</p>
             </div>
           </div>
         </div>
-        <figcaption class="cap" data-i18n="rb_cap">The photo of the 2025 model is my own. WiralBot and StationBot are Withrobot products.</figcaption>
+        <figcaption class="cap" data-i18n="rb_cap">The photo is from a demonstration my colleague and I ran at a robotics research institute. WiralBot and StationBot are Withrobot products.</figcaption>
       </figure>
 
       <article class="case">
@@ -699,7 +695,7 @@ footer{border-top:1px solid var(--rule); padding-block:24px 40px; color:var(--mu
     lens_alt: '집에서 직접 만든 수랭식 AI 서버, 파란 조명',
     work_h: '한 일', work_p: '위드로봇에서 한 일 세 가지를 처음부터 끝까지, 나머지는 짧게 적었어요. 로봇은 회사 제품인 <a href="https://withrobot.com/WiralBot">WiralBot</a>과 StationBot입니다.',
     lbl_p: '문제', lbl_d: '제가 한 일', lbl_r: '결과',
-    c1h: '500 km 시험에서 2 km를 남기고 멈춘 로봇, 원인을 찾았습니다', rb_y26: '2026년형', rb_l26: '와이어를 따라 이동하는 점검 로봇이에요. 카메라, 열화상 카메라, 마이크를 달고 있어요.', rb_vid: '영상: <a href="https://www.youtube.com/shorts/1E1TgBtSVbY">LOGIBRIDGE (YouTube)</a>', rb_ls: '한자리에 고정돼 감시하는 장비예요.', rb_sl: '<a href="https://withrobot.com/StationBot-kor">withrobot.com에서 보기</a>', rb_a2: 'WiralBot 2025년형: 위드로봇 로고가 있는 검은 원통 아래에 카메라가 달린 주황색 구', rb_y25: '2025년형', rb_l25: '이전 모델이에요.', rb_cap: '2025년형 사진은 제가 직접 찍었어요. WiralBot과 StationBot은 위드로봇 제품이에요.', c1m: '2026.07 – 09 · 국가 공인 시험기관',
+    c1h: '500 km 시험에서 2 km를 남기고 멈춘 로봇, 원인을 찾았습니다', rb_y26: '2026년형', rb_l26: '와이어를 따라 이동하는 점검 로봇이에요. 카메라, 열화상 카메라, 마이크를 달고 있어요.', rb_vid: '영상: <a href="https://www.youtube.com/shorts/1E1TgBtSVbY">LOGIBRIDGE (YouTube)</a>', rb_ys: '2025년형', rb_ls: '리프트 팔에 달려 있어요. 한자리에 고정돼 감시하는 장비예요.', rb_sl: '<a href="https://withrobot.com/StationBot-kor">withrobot.com에서 보기</a>', rb_a2: '시연장: 파란 리프트 팔에 주황색 StationBot이 달려 있고, 그 앞 테이블에는 검은 원통과 주황색 구로 된 WiralBot 2025년형이 화면 옆에 놓여 있음', rb_y25: '2025년형', rb_l25: '테이블 위에 있어요. 와이어 로봇의 이전 모델이에요.', rb_cap: '동료와 함께 로봇 연구기관에서 시연했을 때의 사진이에요. WiralBot과 StationBot은 위드로봇 제품이에요.', c1m: '2026.07 – 09 · 국가 공인 시험기관',
     c1p: '공인 시험기관에서 와이어 로봇이 5 m 트랙을 왕복하며 500 km를 목표로 달렸어요. 78일째, 498 km에서 스스로 멈췄습니다.',
     c1d: '원격 접속과 로그 모니터링을 미리 갖춰 두어서 멀리서도 시험할 수 있었어요. 주행 시험 10회의 결과가 모두 같았습니다. 전진은 1–2 A로 문제없이 돌고, 후진은 최대 12.9 A에서 잠겼어요.',
     c1r: '한 장짜리 결론: 구동부가 후진에서 잠기며, 소프트웨어·시리얼 통신·모터 드라이버·트랙은 원인이 아닙니다. 2차 시험은 498 km부터 이어 갈 수 있어요.',
